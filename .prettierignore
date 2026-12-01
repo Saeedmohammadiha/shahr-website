@@ -2,3 +2,6 @@
 out/
 next-env.d.ts
 pnpm-lock.yaml
+*.[jt]s
+*.[jt]sx
+*.[cm][jt]s

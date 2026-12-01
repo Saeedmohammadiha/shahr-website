@@ -9,13 +9,6 @@ pnpm dev
 
 Open http://localhost:3000.
 
-## Customize and deploy
-
-- Edit the landing page in `app/page.tsx` and the FAQ in `features/faq.tsx`. Use `ui-kit/` for shared UI components.
-- Update the name, title, and description in `app/site.ts`.
-- Copy `.env.example` to `.env.local` for local configuration. Set `SITE_URL` to the public HTTPS origin at build time to enable the canonical URL. Leave it unset on previews so the pages emit `noindex`.
-- For new public pages, set a unique title, description, and canonical path.
-
 ## Checks
 
 ```sh
@@ -25,4 +18,4 @@ pnpm format:check
 pnpm build
 ```
 
-Run `pnpm format` to apply Prettier and `pnpm start` to serve the production build.
+Run `pnpm format` to apply ESLint fixes to JavaScript and TypeScript and Prettier formatting to other files. Run `pnpm start` to serve the production build.

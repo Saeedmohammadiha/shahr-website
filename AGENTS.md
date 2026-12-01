@@ -5,7 +5,8 @@ This project is a multi-section landing page for a customer club.
 
 ## Structure and stack
 
-- Use Next.js App Router and TypeScript. Keep routes and layouts in `app/`, feature-specific code in `features/`, and shared UI primitives in `components/`.
+- Use Next.js App Router and TypeScript. Keep routes and layouts in `app/`, feature-specific code in `features/`, and sha
+ `components/`.
 - Use Tailwind CSS for styling. When adding or changing an interactive primitive, consult the [Base UI documentation](https://base-ui.com/llms.txt).
 - Prefer the simplest change that meets the request. Reuse existing components and patterns where they fit.
 
