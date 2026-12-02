@@ -1,8 +1,10 @@
 export const site = {
-  description: "",
-  name: "Shahr Club",
+  description: "در باشگاه مشتریان بانک شهر با فعالیت‌های بانکی و غیربانکی سیتی کوین کسب کنید و از آن برای دریافت جوایز، تخفیف‌ها و شرکت در قرعه‌کشی‌ها استفاده کنید.",
+  icon: "/shahr/icon-512.png",
+  name: "باشگاه مشتریان بانک شهر",
   origin: process.env.SITE_URL
     ? new URL(process.env.SITE_URL).origin
     : undefined,
-  title: "Shahr Club",
+  shortName: "باشگاه بانک شهر",
+  title: "باشگاه مشتریان بانک شهر",
 };

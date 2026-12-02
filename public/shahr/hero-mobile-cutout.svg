@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="424.731" height="296.876" viewBox="0 0 424.731 296.876" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Subtract" d="M424.731 296.876H0V0H424.731V296.876ZM387.141 63.2061C371.355 63.2061 358.558 76.0032 358.558 91.7891C358.558 107.575 371.355 120.372 387.141 120.372C402.926 120.372 415.723 107.575 415.724 91.7891C415.724 76.0032 402.927 63.2061 387.141 63.2061ZM168.483 14.5439C152.698 14.5439 139.9 27.3411 139.9 43.127C139.9 58.9129 152.698 71.71 168.483 71.71C184.269 71.7097 197.065 58.9127 197.065 43.127C197.065 27.3412 184.269 14.5442 168.483 14.5439Z" fill="url(#paint0_linear_0_60)"/>
+<defs>
+<linearGradient id="paint0_linear_0_60" x1="212.366" y1="214.787" x2="212.366" y2="296.876" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D9D9D9"/>
+<stop offset="1" stop-color="#737373" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,20 +1,191 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 50;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Hairline.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Hairline.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Thin.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Thin.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-UltraLight.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-UltraLight.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Light.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Light.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Regular.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Regular.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Medium.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Medium.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-DemiBold.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-DemiBold.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Bold.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Bold.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-ExtraBold.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-ExtraBold.woff") format("woff");
+}
+
+@font-face {
+  font-family: DanaFaNum;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src:
+    url("/fonts/woff2/DanaFaNum-Black.woff2") format("woff2"),
+    url("/fonts/woff/DanaFaNum-Black.woff") format("woff");
+}
+
 @theme {
-  --color-paper: #f8faf4;
-  --color-ink: #142c24;
-  --color-muted: #4b6158;
-  --color-line: #d7e0d6;
-  --color-forest: #10372b;
-  --color-lime: #d8f78d;
+  --font-sans: DanaFaNum, "Noto Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+  --color-paper: #221f1f;
+  --color-ink: #fff;
+  --color-accent: #ff4658;
+  --color-login: #df1d32;
 }
 
-body {
-  background: var(--color-paper);
-  color: var(--color-ink);
+@layer base {
+  :focus-visible {
+    @apply outline-2 outline-offset-3 outline-[#ff8190];
+  }
 }
 
-:focus-visible {
-  outline: 2px solid #48753f;
-  outline-offset: 4px;
+@utility landing-width {
+  @apply mx-auto w-[calc(100%-2.5rem)] max-w-[72.375rem];
+}
+
+@utility landing-part {
+  min-block-size: var(--panel-height);
+}
+
+@utility landing-backdrop {
+  &::before {
+    @apply pointer-events-none fixed inset-0 -z-10 content-[''];
+    block-size: clamp(13rem, 29vh, 17rem);
+    background:
+      linear-gradient(
+        to bottom,
+        rgb(43 24 21 / 51%) 3%,
+        var(--color-paper) 100%
+      ),
+      linear-gradient(112deg, rgb(145 37 16 / 76%), rgb(72 29 24 / 57%)),
+      url("/shahr/pattern.webp") top left / 480px auto repeat-x;
+
+    @variant md {
+      block-size: min(80vh, 43.75rem);
+      background:
+        linear-gradient(to bottom, transparent, var(--color-paper) 78%),
+        linear-gradient(110deg, rgb(113 34 19 / 47%), rgb(35 27 26 / 97%) 73%),
+        url("/shahr/pattern.webp") top left / 480px auto repeat-x;
+      mask-image: url("/shahr/pattern-mask.svg");
+      mask-size: 100% 100%;
+    }
+  }
+}
+
+@utility border-gradient {
+  @apply relative;
+
+  &::before {
+    @apply pointer-events-none absolute -inset-px rounded-[inherit] p-px mask-exclude content-[''];
+    background: linear-gradient(
+      26.4deg,
+      rgb(255 255 255 / 55%),
+      transparent 52%,
+      rgb(255 255 255 / 51%)
+    );
+    mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+    mask-origin: content-box, border-box;
+    mask-clip: content-box, border-box;
+  }
+}
+
+@utility hero-art-mask {
+  mask-image:
+    url("/shahr/hero-mobile-mask.svg"), url("/shahr/hero-mobile-cutout.svg");
+  mask-mode: alpha;
+  mask-composite: intersect;
+  mask-position:
+    2.14% -13px,
+    left -13px;
+  mask-size:
+    99.2% 104.7%,
+    101.7% 104.7%;
+  mask-repeat: no-repeat;
+  background: radial-gradient(
+    ellipse at center,
+    rgb(114 39 27 / 37%),
+    transparent 62%
+  );
+
+  @variant md {
+    mask-image: url("/shahr/hero-mask.svg"), url("/shahr/hero-cutout.svg");
+    mask-position:
+      2.13% -26px,
+      left -26px;
+  }
 }
