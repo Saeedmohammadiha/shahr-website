@@ -1,0 +1,134 @@
+<frame id="1137:133220" name="Frame 48096495" x="142" y="301" width="1157" height="364">
+  <frame id="1137:133221" name="Frame 48096477" x="-589" y="0" width="266" height="364">
+    <frame id="1137:133222" name="Frame 55" x="6" y="6" width="254" height="352">
+      <rounded-rectangle id="1137:133223" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:133224" name="Frame 54" x="6" y="156" width="242" height="196">
+        <text id="1137:133225" name="٪۲۰ تخفیف درخواست خودرو" x="55" y="0" width="187" height="32" />
+        <text id="1137:133226" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="40" width="242" height="72" />
+        <frame id="1137:133227" name="Frame 47" x="0" y="120" width="242" height="32">
+          <frame id="1137:133228" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:133229" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:133383" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:133384" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:133385" name="Frame 52" x="0" y="160" width="242" height="36">
+          <frame id="1137:133386" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:133387" name="chevron-left" x="58" y="8" width="16" height="16" />
+            <text id="1137:133388" name="دریافت تخفیف" x="78" y="0" width="86" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:133389" name="Frame 48096475" x="-293" y="0" width="266" height="364">
+    <frame id="1137:133390" name="Frame 55" x="6" y="6" width="254" height="352">
+      <rounded-rectangle id="1137:133391" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:133392" name="Frame 54" x="6" y="156" width="242" height="196">
+        <text id="1137:133393" name="٪۲۰ تخفیف درخواست خودرو" x="55" y="0" width="187" height="32" />
+        <text id="1137:133394" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="40" width="242" height="72" />
+        <frame id="1137:133395" name="Frame 47" x="0" y="120" width="242" height="32">
+          <frame id="1137:133396" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:133397" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:133551" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:133552" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:133553" name="Frame 52" x="0" y="160" width="242" height="36">
+          <frame id="1137:133554" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:133555" name="chevron-left" x="58" y="8" width="16" height="16" />
+            <text id="1137:133556" name="دریافت تخفیف" x="78" y="0" width="86" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:133557" name="Frame 48096479" x="3" y="0" width="266" height="364">
+    <frame id="1137:133558" name="Frame 55" x="6" y="6" width="254" height="352">
+      <rounded-rectangle id="1137:133559" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:133560" name="Frame 54" x="6" y="156" width="242" height="196">
+        <text id="1137:133561" name="٪۲۰ تخفیف درخواست خودرو" x="55" y="0" width="187" height="32" />
+        <text id="1137:133562" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="40" width="242" height="72" />
+        <frame id="1137:133563" name="Frame 47" x="0" y="120" width="242" height="32">
+          <frame id="1137:133564" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:133565" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:133719" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:133720" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:133721" name="Frame 52" x="0" y="160" width="242" height="36">
+          <frame id="1137:133722" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:133723" name="chevron-left" x="58" y="8" width="16" height="16" />
+            <text id="1137:133724" name="دریافت تخفیف" x="78" y="0" width="86" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:133725" name="Frame 48096480" x="299" y="0" width="266" height="364">
+    <frame id="1137:133726" name="Frame 55" x="6" y="6" width="254" height="352">
+      <rounded-rectangle id="1137:133727" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:133728" name="Frame 54" x="6" y="156" width="242" height="196">
+        <text id="1137:133729" name="٪۲۰ تخفیف درخواست خودرو" x="55" y="0" width="187" height="32" />
+        <text id="1137:133730" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="40" width="242" height="72" />
+        <frame id="1137:133731" name="Frame 47" x="0" y="120" width="242" height="32">
+          <frame id="1137:133732" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:133733" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:133887" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:133888" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:133889" name="Frame 52" x="0" y="160" width="242" height="36">
+          <frame id="1137:133890" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:133891" name="chevron-left" x="58" y="8" width="16" height="16" />
+            <text id="1137:133892" name="دریافت تخفیف" x="78" y="0" width="86" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:133893" name="Frame 48096462" x="595" y="0" width="266" height="364">
+    <frame id="1137:133894" name="Frame 55" x="6" y="6" width="254" height="352">
+      <rounded-rectangle id="1137:133895" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:133896" name="Frame 54" x="6" y="156" width="242" height="196">
+        <text id="1137:133897" name="٪۲۰ تخفیف خرید کالا از دیجی‌کالا" x="32" y="0" width="210" height="32" />
+        <text id="1137:133898" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="40" width="242" height="72" />
+        <frame id="1137:133899" name="Frame 47" x="0" y="120" width="242" height="32">
+          <frame id="1137:133900" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:133901" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:134055" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:134056" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:134057" name="Frame 52" x="0" y="160" width="242" height="36">
+          <frame id="1137:134058" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:134059" name="chevron-left" x="58" y="8" width="16" height="16" />
+            <text id="1137:134060" name="دریافت تخفیف" x="78" y="0" width="86" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:134061" name="Frame 48096478" x="891" y="0" width="266" height="364">
+    <frame id="1137:134062" name="Frame 55" x="6" y="6" width="254" height="352">
+      <rounded-rectangle id="1137:134063" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:134064" name="Frame 54" x="6" y="156" width="242" height="196">
+        <text id="1137:134065" name="٪۲۰ تخفیف درخواست خودرو" x="55" y="0" width="187" height="32" />
+        <text id="1137:134066" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="40" width="242" height="72" />
+        <frame id="1137:134067" name="Frame 47" x="0" y="120" width="242" height="32">
+          <frame id="1137:134068" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:134069" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:134223" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:134224" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:134225" name="Frame 52" x="0" y="160" width="242" height="36">
+          <frame id="1137:134226" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:134227" name="chevron-left" x="58" y="8" width="16" height="16" />
+            <text id="1137:134228" name="دریافت تخفیف" x="78" y="0" width="86" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</frame>

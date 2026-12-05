@@ -1,0 +1,107 @@
+<frame id="1137:135835" name="Frame 48096495" x="142" y="301" width="1157" height="284">
+  <frame id="1137:135836" name="Frame 48096478" x="-293" y="0" width="266" height="284">
+    <frame id="1137:135837" name="Frame 55" x="6" y="6" width="254" height="272">
+      <rounded-rectangle id="1137:135838" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:135839" name="Frame 54" x="6" y="156" width="242" height="116">
+        <text id="1137:135840" name="خیریه علی اکبر" x="151" y="0" width="91" height="32" />
+        <frame id="1137:135841" name="Frame 47" x="0" y="40" width="242" height="32">
+          <frame id="1137:135842" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:135843" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:135997" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:135998" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:135999" name="Frame 52" x="0" y="80" width="242" height="36">
+          <frame id="1137:136000" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:136001" name="chevron-left" x="44.5" y="8" width="16" height="16" />
+            <text id="1137:136002" name="مشارکت در نیکوکاری" x="64.5" y="0" width="113" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:136003" name="Frame 48096482" x="3" y="0" width="266" height="284">
+    <frame id="1137:136004" name="Frame 55" x="6" y="6" width="254" height="272">
+      <rounded-rectangle id="1137:136005" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:136006" name="Frame 54" x="6" y="156" width="242" height="116">
+        <text id="1137:136007" name="خیریه علی اکبر" x="151" y="0" width="91" height="32" />
+        <frame id="1137:136008" name="Frame 47" x="0" y="40" width="242" height="32">
+          <frame id="1137:136009" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:136010" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:136164" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:136165" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:136166" name="Frame 52" x="0" y="80" width="242" height="36">
+          <frame id="1137:136167" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:136168" name="chevron-left" x="44.5" y="8" width="16" height="16" />
+            <text id="1137:136169" name="مشارکت در نیکوکاری" x="64.5" y="0" width="113" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:136170" name="Frame 48096481" x="299" y="0" width="266" height="284">
+    <frame id="1137:136171" name="Frame 55" x="6" y="6" width="254" height="272">
+      <rounded-rectangle id="1137:136172" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:136173" name="Frame 54" x="6" y="156" width="242" height="116">
+        <text id="1137:136174" name="خیریه کمک به اتیام" x="118" y="0" width="124" height="32" />
+        <frame id="1137:136175" name="Frame 47" x="0" y="40" width="242" height="32">
+          <frame id="1137:136176" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:136177" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:136331" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:136332" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:136333" name="Frame 52" x="0" y="80" width="242" height="36">
+          <frame id="1137:136334" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:136335" name="chevron-left" x="44.5" y="8" width="16" height="16" />
+            <text id="1137:136336" name="مشارکت در نیکوکاری" x="64.5" y="0" width="113" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:136337" name="Frame 48096479" x="595" y="0" width="266" height="284">
+    <frame id="1137:136338" name="Frame 55" x="6" y="6" width="254" height="272">
+      <rounded-rectangle id="1137:136339" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:136340" name="Frame 54" x="6" y="156" width="242" height="116">
+        <text id="1137:136341" name="خیریه کودکان علی اصغر" x="93" y="0" width="149" height="32" />
+        <frame id="1137:136342" name="Frame 47" x="0" y="40" width="242" height="32">
+          <frame id="1137:136343" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:136344" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:136498" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:136499" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:136500" name="Frame 52" x="0" y="80" width="242" height="36">
+          <frame id="1137:136501" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:136502" name="chevron-left" x="44.5" y="8" width="16" height="16" />
+            <text id="1137:136503" name="مشارکت در نیکوکاری" x="64.5" y="0" width="113" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1137:136504" name="Frame 48096480" x="891" y="0" width="266" height="284">
+    <frame id="1137:136505" name="Frame 55" x="6" y="6" width="254" height="272">
+      <rounded-rectangle id="1137:136506" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+      <frame id="1137:136507" name="Frame 54" x="6" y="156" width="242" height="116">
+        <text id="1137:136508" name="خیریه محک" x="166" y="0" width="76" height="32" />
+        <frame id="1137:136509" name="Frame 47" x="0" y="40" width="242" height="32">
+          <frame id="1137:136510" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+            <frame id="1137:136511" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+            <text id="1137:136665" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+          </frame>
+          <text id="1137:136666" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+        </frame>
+        <frame id="1137:136667" name="Frame 52" x="0" y="80" width="242" height="36">
+          <frame id="1137:136668" name="Frame 51" x="10" y="2" width="222" height="32">
+            <instance id="1137:136669" name="chevron-left" x="44.5" y="8" width="16" height="16" />
+            <text id="1137:136670" name="مشارکت در نیکوکاری" x="64.5" y="0" width="113" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</frame>

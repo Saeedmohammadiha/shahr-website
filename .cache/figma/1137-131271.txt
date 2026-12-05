@@ -1,0 +1,10 @@
+const assetPathPrefix = "[temporary asset URL removed]";
+const imgRectangle16 = `${assetPathPrefix}/7288c.png`;
+
+export default function Rectangle16() {
+  return (
+    <div className="overflow-clip relative rounded-[29.867px] size-full" data-node-id="1137:131271">
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[29.867px] size-full" src={imgRectangle16} />
+    </div>
+  );
+}
