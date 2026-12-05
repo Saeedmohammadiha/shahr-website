@@ -1,4 +1,8 @@
-export const activityGroups = [
+import {
+  type ActivityData, type ActivityGroupData,
+} from "./types";
+
+export const activityGroups: readonly ActivityGroupData[] = [
   {
     collapsible: true,
     count: 10,
@@ -20,12 +24,10 @@ export const activityGroups = [
     id: "non-banking",
     title: "فعالیت‌های غیر بانکی",
   },
-] as const;
+];
 
-export const activitySample = {
+export const activitySample: ActivityData = {
   calculation: "هر افتتاح حساب حضوری ۱۰۰ سیتی کوین",
   monthlyLimit: "۱۰۰",
   title: "سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند.",
 };
-
-export const persianNumber = new Intl.NumberFormat("fa-IR");
