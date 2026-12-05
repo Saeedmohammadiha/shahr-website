@@ -10,6 +10,9 @@ This project is a multi-section landing page for a customer club.
 - don't asume anything if it is not clear enough, always ask.
 - For UI always use the existing components of the design library(BaseUI).
 - Always use the project library first, like the tailwind for css.
+- Each file must only contain one component defenition.
+- Never use string concatination with (+) for classNames
+
 
 ## Structure and stack
 
