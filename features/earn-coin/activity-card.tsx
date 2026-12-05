@@ -3,7 +3,7 @@ import {
 } from "react";
 import {
   Typography,
-} from "./primitives/typography";
+} from "../../components/primitives/typography";
 
 interface ActivityCardProps {
   calculation: string;
