@@ -1,5 +1,8 @@
 export const site = {
   description: "در باشگاه مشتریان بانک شهر با فعالیت‌های بانکی و غیربانکی سیتی کوین کسب کنید و از آن برای دریافت جوایز، تخفیف‌ها و شرکت در قرعه‌کشی‌ها استفاده کنید.",
+  get homeUrl() {
+    return this.origin ? new URL("/", this.origin).href : undefined;
+  },
   icon: "/shahr/icon-512.png",
   name: "باشگاه مشتریان بانک شهر",
   origin: process.env.SITE_URL
