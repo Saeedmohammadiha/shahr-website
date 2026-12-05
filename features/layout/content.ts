@@ -8,16 +8,8 @@ export const sections = [
     label: "خرج سیتی کوین",
   },
   {
-    id: "gallery",
-    label: "تصاویر",
-  },
-  {
-    id: "news",
-    label: "خبرها",
-  },
-  {
     id: "other",
-    label: "سایر",
+    label: "درباره ما",
   },
 ] as const;
 

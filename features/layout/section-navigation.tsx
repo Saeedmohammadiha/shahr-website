@@ -5,8 +5,6 @@ import {
 
 const sectionWidths = {
   earn: "md:min-w-[12.75rem]",
-  gallery: "md:min-w-[7.5625rem]",
-  news: "md:min-w-[7.0625rem]",
   other: "md:min-w-[6.5625rem]",
   spend: "md:min-w-[10.9375rem]",
 };
@@ -74,14 +72,10 @@ export function SectionNavigation({
             );
 
             return (
-              <li className={"shrink-0"} key={icon}>
+              <li className={"shrink-0 "} key={icon}>
                 <a
                   aria-current={isActive ? "true" : undefined}
-                  className={
-                    `section-pill group/section relative isolate flex min-h-11 items-center rounded-full border border-white/10 bg-white/[0.055] pe-10 ps-3 text-xs whitespace-nowrap ${sectionWidths[icon]} `
-                    + "aria-[current=true]:border-[#ff7683] aria-[current=true]:bg-linear-[195deg,#eb1d30,#790a16_95%] "
-                    + "md:min-h-14 md:pe-13 md:ps-5 md:text-base md:aria-[current=true]:min-h-16 md:aria-[current=true]:pe-16 md:aria-[current=true]:text-[1.0625rem]"
-                  }
+                  className={`border-gradient section-pill group/section relative isolate flex min-h-11 items-center rounded-full border border-white/10 bg-white/[0.055] pe-10 ps-3 text-xs whitespace-nowrap ${sectionWidths[icon]} aria-[current=true]:border-[#ff7683] aria-[current=true]:bg-linear-[195deg,#eb1d30,#790a16_95%] md:min-h-14 md:pe-13 md:ps-5 md:text-base md:aria-[current=true]:min-h-16 md:aria-[current=true]:pe-16 md:aria-[current=true]:text-[1.0625rem]`}
                   href={`#${icon}`}
                   onClick={
                     (event) => {
