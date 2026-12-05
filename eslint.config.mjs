@@ -336,6 +336,15 @@ export default defineConfig([
       "import/no-named-as-default-member": "error",
       "import/no-named-default": "error",
       "import/no-self-import": "error",
+      "import/no-unresolved": [
+        "error",
+        {
+          // Next.js resolves this marker internally.
+          ignore: [
+            "^server-only$",
+          ],
+        },
+      ],
       "import/no-useless-path-segments": "error",
       "import/order": [
         "error",
