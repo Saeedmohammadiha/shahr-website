@@ -8,11 +8,11 @@ import {
   LandingExperience,
 } from "../features/landing/landing-experience";
 import {
-  PanelContent,
-} from "../features/landing/panel-content";
-import {
   LandingHeader,
 } from "../features/layout/header";
+import {
+  OtherContent,
+} from "../features/other/other";
 import {
   SpendContent,
 } from "../features/spend-coin/spend";
@@ -20,58 +20,73 @@ import {
   site,
 } from "./site";
 
+const socialImage = site.homeUrl
+  ? {
+      alt: site.name,
+      height: 630,
+      url: new URL("/shahr/social-card.png", site.homeUrl).href,
+      width: 1200,
+    }
+  : undefined;
+
 export const metadata: Metadata = {
-  alternates: site.origin
+  alternates: site.homeUrl
     ? {
-        canonical: "/",
+        canonical: site.homeUrl,
       }
     : undefined,
   openGraph: {
     description: site.description,
-    images: site.origin
-      ? [
-          {
-            alt: site.name,
-            height: 512,
-            url: site.icon,
-            width: 512,
-          },
-        ]
-      : undefined,
+    images: socialImage,
     locale: "fa_IR",
     siteName: site.name,
     title: site.title,
     type: "website",
-    url: site.origin ? "/" : undefined,
+    url: site.homeUrl,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     description: site.description,
-    images: site.origin
-      ? [
-          {
-            alt: site.name,
-            url: site.icon,
-          },
-        ]
-      : undefined,
+    images: socialImage,
     title: site.title,
   },
 };
 
 export default function Home() {
-  return (
-    <LandingExperience
-      content={
-        {
-          earn: <EarnContent />,
-          gallery: <PanelContent id={"gallery"} />,
-          news: <PanelContent id={"news"} />,
-          other: <PanelContent id={"other"} />,
-          spend: <SpendContent />,
-        }
+  const website = site.homeUrl
+    ? {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        inLanguage: "fa",
+        name: site.name,
+        url: site.homeUrl,
       }
-      header={<LandingHeader />}
-    />
+    : undefined;
+
+  return (
+    <>
+      {
+        website && (
+          <script
+            dangerouslySetInnerHTML={
+              {
+                __html: JSON.stringify(website).replace(/</g, "\\u003c"),
+              }
+            }
+            type={"application/ld+json"}
+          />
+        )
+      }
+      <LandingExperience
+        content={
+          {
+            earn: <EarnContent />,
+            other: <OtherContent />,
+            spend: <SpendContent />,
+          }
+        }
+        header={<LandingHeader />}
+      />
+    </>
   );
 }
