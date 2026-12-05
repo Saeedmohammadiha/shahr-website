@@ -45,6 +45,7 @@ export function LandingExperience({
     let lastWheelTime = -Infinity;
     let hasUsedWheelGesture = false;
     let touch: {
+      horizontalScroll: Element | null;
       index: number;
       x: number;
       y: number;
@@ -116,8 +117,13 @@ export function LandingExperience({
         }, 0);
     }
 
+    function horizontalScroller(target: EventTarget | null) {
+      return target instanceof Element ? target.closest("[data-horizontal-scroll]") : null;
+    }
+
     function onWheel(event: WheelEvent) {
-      if (event.ctrlKey) {
+      const isHorizontal = Math.abs(event.deltaX) > Math.abs(event.deltaY);
+      if (event.ctrlKey || ((isHorizontal || event.shiftKey) && horizontalScroller(event.target))) {
         return;
       }
 
@@ -130,7 +136,7 @@ export function LandingExperience({
       }
 
       // Match the swipe direction: rightward input brings the next RTL panel in from the left.
-      const distance = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+      const distance = isHorizontal ? event.deltaX : event.deltaY;
       if (distance !== 0 && canMove(Math.sign(distance))) {
         hasUsedWheelGesture = true;
         switchSection(current + Math.sign(distance));
@@ -141,6 +147,7 @@ export function LandingExperience({
       const point = event.touches.item(0);
       touch = point && event.touches.length === 1
         ? {
+            horizontalScroll: horizontalScroller(event.target),
             index: current,
             x: point.clientX,
             y: point.clientY,
@@ -157,7 +164,12 @@ export function LandingExperience({
 
       const horizontal = point.clientX - start.x;
       const vertical = start.y - point.clientY;
-      const distance = Math.abs(horizontal) > Math.abs(vertical) ? horizontal : vertical;
+      const isHorizontal = Math.abs(horizontal) > Math.abs(vertical);
+      if (isHorizontal && start.horizontalScroll) {
+        return;
+      }
+
+      const distance = isHorizontal ? horizontal : vertical;
       if (distance === 0 || !canMove(Math.sign(distance))) {
         // Measure the next gesture from the edge when a swipe reaches the end.
         start.x = point.clientX;
