@@ -2,7 +2,7 @@
 
 Core Web Vitals directly impact SEO rankings. Google uses these metrics:
 - **LCP (Largest Contentful Paint)**: < 2.5s
-- **FID (First Input Delay)**: < 100ms  
+- **INP (Interaction to Next Paint)**: ≤ 200ms
 - **CLS (Cumulative Layout Shift)**: < 0.1
 
 ## Image Optimization

@@ -502,7 +502,7 @@ When auditing or implementing SEO, check:
 
 **Performance:**
 - [ ] LCP < 2.5s (Largest Contentful Paint)
-- [ ] FID < 100ms (First Input Delay)
+- [ ] INP ≤ 200ms (Interaction to Next Paint)
 - [ ] CLS < 0.1 (Cumulative Layout Shift)
 - [ ] Images optimized (WebP, correct sizes)
 - [ ] Critical CSS inlined
