@@ -48,7 +48,7 @@ export async function EarnContent() {
           <Typography as={"p"} className={"mt-4 max-w-[21rem] md:max-w-none"} variant={"lead"}>
             {"با فعالیت‌های بانکی و همراهی با باشگاه مشتریان بانک شهر، سیتی کوین جمع کنید و آن را برای جوایز، تخفیف‌ها، قرعه‌کشی‌ها و فرصت‌های ویژه به کار بگیرید."}
           </Typography>
-          <Button disabled variant={"callToAction"}>
+          <Button className={"cursor-pointer"} disabled variant={"callToAction"}>
             {"ورود به باشگاه مشتریان"}
             <span className={"grid size-8 shrink-0 place-items-center rounded-full bg-white"}>
               <Image alt={""} height={20} src={"/shahr/arrow.svg"} width={20} />

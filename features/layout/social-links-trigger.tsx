@@ -11,7 +11,7 @@ export function SocialLinksTrigger() {
     <PopoverTrigger
       aria-label={"پیوندها"}
       className={"group/social border-gradient min-w-25 border-transparent! px-4 data-popup-open:bg-white data-popup-open:text-black"}
-      render={<Button variant={"secondary"} />}
+      render={<Button className={"cursor-pointer"} variant={"secondary"} />}
     >
       <span className={"group-data-popup-open/social:hidden"}>{"پیوندها"}</span>
       <span aria-hidden className={"hidden group-data-popup-open/social:block"}>

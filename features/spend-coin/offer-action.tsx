@@ -33,7 +33,7 @@ export function OfferAction({
   const button = (
     <Button
       aria-label={`${offerActions[kind]}: ${offer.title}`}
-      className={"enabled:cursor-pointer enabled:hover:bg-[#a0313b]/40"}
+      className={"cursor-pointer enabled:hover:bg-[#a0313b]/40"}
       disabled={kind !== "festival"}
       variant={"spendOffer"}
     >

@@ -13,11 +13,11 @@ export function LandingHeader() {
         <Image alt={"باشگاه مشتریان بانک شهر"} height={40} loading={"eager"} src={"/shahr/logo.webp"} width={40} />
       </div>
       <div className={"flex items-center gap-2"}>
-        <Button aria-label={"پشتیبانی"} className={"size-12 border-gradient"} disabled variant={"secondary"}>
+        <Button aria-label={"پشتیبانی"} className={"size-12 cursor-pointer border-gradient"} disabled variant={"secondary"}>
           <Image alt={""} height={24} src={"/shahr/support.svg"} width={24} />
         </Button>
         <SocialLinks />
-        <Button className={"border-gradient"} disabled variant={"primary"}>{"ورود"}</Button>
+        <Button className={"cursor-pointer border-gradient"} disabled variant={"primary"}>{"ورود"}</Button>
       </div>
     </header>
   );

@@ -34,7 +34,7 @@ export function StatusPage({
         <Typography as={"p"} className={"mt-3"} variant={"lead"}>{description}</Typography>
         <div className={"mt-8 flex flex-wrap justify-center gap-3"}>
           {actions}
-          <Link className={`inline-flex min-h-12 items-center justify-center rounded-full border px-6 text-sm font-bold text-white transition-colors ${homeLinkStyle}`} href={"/"}>
+          <Link className={`inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full border px-6 text-sm font-bold text-white transition-colors ${homeLinkStyle}`} href={"/"}>
             {"بازگشت به صفحه اصلی"}
           </Link>
         </div>

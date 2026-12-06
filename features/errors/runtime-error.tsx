@@ -13,7 +13,7 @@ export function RuntimeError({
   retry: () => void;
 }) {
   const retryAction = (
-    <Button className={"transition-colors hover:bg-[#bd1529]"} onClick={retry} variant={"primary"}>
+    <Button className={"cursor-pointer transition-colors hover:bg-[#bd1529]"} onClick={retry} variant={"primary"}>
       {"تلاش دوباره"}
     </Button>
   );

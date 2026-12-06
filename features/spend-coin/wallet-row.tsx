@@ -28,7 +28,7 @@ export function WalletRow({
       </div>
       <Button
         aria-label={`${walletConversionTitle} در ${provider.name}`}
-        className={"ms-auto"}
+        className={"ms-auto cursor-pointer"}
         disabled
         variant={"walletConversion"}
       >
