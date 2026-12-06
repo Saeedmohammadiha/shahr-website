@@ -9,7 +9,7 @@ export const sections = [
   },
   {
     id: "other",
-    label: "درباره ما",
+    label: "سایر",
   },
 ] as const;
 
