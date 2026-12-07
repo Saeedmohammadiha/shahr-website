@@ -18,12 +18,18 @@ interface LandingExperienceProps {
   header: ReactNode;
 }
 
+interface SectionDestination {
+  focusTarget?: boolean;
+  fragment: string;
+  index: number;
+  target?: HTMLElement;
+}
+
 export function LandingExperience({
   content, header,
 }: LandingExperienceProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLElement>(null);
-  const navigate = useRef<((index: number) => void) | null>(null);
   const [
     active,
     setActive,
@@ -38,9 +44,9 @@ export function LandingExperience({
 
     const panels = Array.from(stage.querySelectorAll<HTMLElement>(".landing-panel"));
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let current = Math.max(0, panels.findIndex((panel) => {
-      return `#${panel.id}` === window.location.hash;
-    }));
+    const initial = resolveFragment(window.location.hash);
+    let current = initial?.index ?? 0;
+    let pending: SectionDestination | undefined;
     let transition: gsap.core.Timeline | undefined;
     let lastWheelTime = -Infinity;
     let hasUsedWheelGesture = false;
@@ -50,6 +56,40 @@ export function LandingExperience({
       x: number;
       y: number;
     } | undefined;
+
+    function resolveFragment(fragment: string): SectionDestination | undefined {
+      if (!fragment || fragment === "#") {
+        return {
+          fragment: "",
+          index: 0,
+        };
+      }
+
+      let id: string;
+      try {
+        id = decodeURIComponent(fragment.slice(1));
+      }
+      catch {
+        return undefined;
+      }
+
+      const target = document.getElementById(id);
+      if (!target) {
+        return undefined;
+      }
+
+      const index = panels.findIndex((panel) => {
+        return panel.contains(target);
+      });
+
+      return index < 0
+        ? undefined
+        : {
+            fragment,
+            index,
+            target,
+          };
+    }
 
     function updateProgress() {
       const panel = panels[current];
@@ -65,8 +105,41 @@ export function LandingExperience({
         : current > 0 && panel.scrollTop <= 1;
     }
 
-    function switchSection(next: number) {
-      if (next === current || transition) {
+    function showDestination({
+      focusTarget, fragment, index, target,
+    }: SectionDestination) {
+      const panel = panels[index];
+      if (target && target !== panel) {
+        target.scrollIntoView({
+          block: "start",
+        });
+        if (focusTarget && (target.tabIndex >= 0 || target.hasAttribute("tabindex"))) {
+          target.focus({
+            preventScroll: true,
+          });
+        }
+      }
+      else {
+        panel.scrollTop = 0;
+      }
+
+      if (window.location.hash !== fragment) {
+        const url = new URL(window.location.href);
+        url.hash = fragment;
+        window.history.replaceState(null, "", url);
+      }
+      updateProgress();
+    }
+
+    function navigateTo(destination: SectionDestination) {
+      if (transition) {
+        pending = destination;
+        return;
+      }
+
+      const next = destination.index;
+      if (next === current) {
+        showDestination(destination);
         return;
       }
 
@@ -86,9 +159,18 @@ export function LandingExperience({
         root!.removeAttribute("data-transitioning");
         current = next;
         setActive(next);
-        updateProgress();
         transition?.revert();
         transition = undefined;
+
+        const nextDestination = pending;
+        pending = undefined;
+        if (nextDestination) {
+          updateProgress();
+          navigateTo(nextDestination);
+        }
+        else {
+          showDestination(destination);
+        }
       }
 
       if (reducedMotion.matches) {
@@ -115,6 +197,40 @@ export function LandingExperience({
         }, {
           xPercent: -entry,
         }, 0);
+    }
+
+    function switchSection(index: number) {
+      navigateTo({
+        fragment: `#${panels[index].id}`,
+        index,
+      });
+    }
+
+    function onLocationChange() {
+      const destination = resolveFragment(window.location.hash);
+      if (destination) {
+        navigateTo(destination);
+      }
+    }
+
+    function onAnchorClick(event: MouseEvent) {
+      if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+        return;
+      }
+
+      const anchor = event.target instanceof Element ? event.target.closest("a[href^='#']") : null;
+      if (!(anchor instanceof HTMLAnchorElement) || anchor.target || anchor.hasAttribute("download")) {
+        return;
+      }
+
+      const destination = resolveFragment(anchor.hash);
+      if (destination) {
+        event.preventDefault();
+        navigateTo({
+          ...destination,
+          focusTarget: true,
+        });
+      }
     }
 
     function horizontalScroller(target: EventTarget | null) {
@@ -226,7 +342,6 @@ export function LandingExperience({
       }
     }
 
-    navigate.current = switchSection;
     for (const [
       index,
       panel,
@@ -235,6 +350,9 @@ export function LandingExperience({
     }
     root.setAttribute("data-enhanced", "");
     setActive(current);
+    if (initial) {
+      showDestination(initial);
+    }
 
     const observer = new ResizeObserver(updateProgress);
     for (const panel of panels) {
@@ -258,10 +376,12 @@ export function LandingExperience({
     });
     stage.addEventListener("touchend", clearTouch);
     stage.addEventListener("touchcancel", clearTouch);
+    root.addEventListener("click", onAnchorClick);
+    window.addEventListener("hashchange", onLocationChange);
     window.addEventListener("keydown", onKeyDown);
+    window.addEventListener("popstate", onLocationChange);
 
     return () => {
-      navigate.current = null;
       observer.disconnect();
       transition?.revert();
       for (const panel of panels) {
@@ -276,7 +396,10 @@ export function LandingExperience({
       stage.removeEventListener("touchmove", onTouchMove);
       stage.removeEventListener("touchend", clearTouch);
       stage.removeEventListener("touchcancel", clearTouch);
+      root.removeEventListener("click", onAnchorClick);
+      window.removeEventListener("hashchange", onLocationChange);
       window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("popstate", onLocationChange);
     };
   }, []);
 
@@ -291,12 +414,7 @@ export function LandingExperience({
 
   return (
     <div
-      className={
-        "group/landing landing-backdrop relative isolate min-h-dvh pb-(--navigation-height) "
-        + "[--header-height:calc(5.75rem+env(safe-area-inset-top))] [--navigation-height:calc(4.5rem+env(safe-area-inset-bottom))] "
-        + "[--panel-height:calc(100dvh-var(--header-height)-var(--navigation-height))] md:[--header-height:5.875rem] md:[--navigation-height:7rem] "
-        + "data-enhanced:grid data-enhanced:h-dvh data-enhanced:grid-cols-1 data-enhanced:grid-rows-[var(--header-height)_minmax(0,1fr)_var(--navigation-height)] data-enhanced:overflow-hidden data-enhanced:pb-0"
-      }
+      className={"group/landing landing-backdrop relative isolate min-h-dvh pb-(--navigation-height) [--header-height:calc(5.75rem+env(safe-area-inset-top))] [--navigation-height:calc(4.5rem+env(safe-area-inset-bottom))] [--panel-height:calc(100dvh-var(--header-height)-var(--navigation-height))] md:[--header-height:5.875rem] md:[--navigation-height:7rem] data-enhanced:grid data-enhanced:h-dvh data-enhanced:grid-cols-1 data-enhanced:grid-rows-[var(--header-height)_minmax(0,1fr)_var(--navigation-height)] data-enhanced:overflow-hidden data-enhanced:pb-0"}
       ref={rootRef}
     >
       {header}
@@ -311,12 +429,7 @@ export function LandingExperience({
             return (
               <section
                 aria-label={label}
-                className={
-                  "landing-panel focus-visible:-outline-offset-3 group-data-transitioning/landing:pointer-events-none "
-                  + "group-data-enhanced/landing:col-start-1 group-data-enhanced/landing:row-start-1 group-data-enhanced/landing:min-h-0 group-data-enhanced/landing:min-w-0 "
-                  + "group-data-enhanced/landing:touch-pan-y group-data-enhanced/landing:touch-pinch-zoom group-data-enhanced/landing:overflow-x-hidden group-data-enhanced/landing:overflow-y-auto group-data-enhanced/landing:overscroll-none group-data-enhanced/landing:scrollbar-none "
-                  + "group-data-enhanced/landing:[&[inert]:not([data-sliding])]:invisible"
-                }
+                className={"landing-panel focus-visible:-outline-offset-3 group-data-transitioning/landing:pointer-events-none group-data-enhanced/landing:col-start-1 group-data-enhanced/landing:row-start-1 group-data-enhanced/landing:min-h-0 group-data-enhanced/landing:min-w-0 group-data-enhanced/landing:touch-pan-y group-data-enhanced/landing:touch-pinch-zoom group-data-enhanced/landing:overflow-x-hidden group-data-enhanced/landing:overflow-y-auto group-data-enhanced/landing:overscroll-none group-data-enhanced/landing:scrollbar-none group-data-enhanced/landing:[&[inert]:not([data-sliding])]:invisible"}
                 id={id}
                 key={id}
                 tabIndex={0}
@@ -327,19 +440,7 @@ export function LandingExperience({
           })
         }
       </main>
-      <SectionNavigation
-        active={active}
-        onNavigate={
-          (index) => {
-            if (!navigate.current) {
-              return false;
-            }
-
-            navigate.current(index);
-            return true;
-          }
-        }
-      />
+      <SectionNavigation active={sections[active].id} />
     </div>
   );
 }

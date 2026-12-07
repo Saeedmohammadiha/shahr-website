@@ -11,6 +11,9 @@ import {
   LandingHeader,
 } from "../features/layout/header";
 import {
+  NewsContent,
+} from "../features/news/news";
+import {
   OtherContent,
 } from "../features/other/other";
 import {
@@ -81,6 +84,7 @@ export default function Home() {
         content={
           {
             earn: <EarnContent />,
+            news: <NewsContent />,
             other: <OtherContent />,
             spend: <SpendContent />,
           }
