@@ -1,5 +1,7 @@
 .next/
 out/
+.agents/
+AGENTS.md
 next-env.d.ts
 pnpm-lock.yaml
 *.[jt]s
