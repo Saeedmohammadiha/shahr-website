@@ -3,7 +3,7 @@ import {
   Typography,
 } from "../../components/primitives/typography";
 import {
-  newsThumbnails,
+  newsArticles,
 } from "./content";
 import {
   NewsCard,
@@ -23,11 +23,11 @@ export function NewsContent() {
       </div>
       <ul className={"grid grid-cols-1 gap-4 sm:grid-cols-2 min-[900px]:grid-cols-3 xl:grid-cols-4 xl:gap-x-6 xl:gap-y-5.5 xl:ps-4 xl:[&>li:nth-child(-n+4)]:mb-2.5"}>
         {
-          newsThumbnails.map((thumbnail, index) => {
+          newsArticles.map((article, index) => {
             const isArchiveStart = index === 8;
             return (
-              <li className={"min-w-0 scroll-mt-4"} id={isArchiveStart ? "more-news" : undefined} key={index} tabIndex={isArchiveStart ? -1 : undefined}>
-                <NewsCard featured={index === 1} thumbnail={thumbnail} />
+              <li className={"min-w-0 scroll-mt-4"} id={isArchiveStart ? "more-news" : undefined} key={article.id} tabIndex={isArchiveStart ? -1 : undefined}>
+                <NewsCard article={article} featured={index === 1} />
               </li>
             );
           })
