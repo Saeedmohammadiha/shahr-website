@@ -4,9 +4,6 @@ import {
   useEffect, useRef, useState, type ReactNode,
 } from "react";
 import {
-  gsap,
-} from "gsap";
-import {
   sections, type SectionId,
 } from "../layout/content";
 import {
@@ -47,7 +44,7 @@ export function LandingExperience({
     const initial = resolveFragment(window.location.hash);
     let current = initial?.index ?? 0;
     let pending: SectionDestination | undefined;
-    let transition: gsap.core.Timeline | undefined;
+    let transition: Animation[] | undefined;
     let lastWheelTime = -Infinity;
     let hasUsedWheelGesture = false;
     let touch: {
@@ -131,6 +128,14 @@ export function LandingExperience({
       updateProgress();
     }
 
+    function stopTransition() {
+      for (const animation of transition ?? []) {
+        animation.onfinish = null;
+        animation.cancel();
+      }
+      transition = undefined;
+    }
+
     function navigateTo(destination: SectionDestination) {
       if (transition) {
         pending = destination;
@@ -159,8 +164,7 @@ export function LandingExperience({
         root!.removeAttribute("data-transitioning");
         current = next;
         setActive(next);
-        transition?.revert();
-        transition = undefined;
+        stopTransition();
 
         const nextDestination = pending;
         pending = undefined;
@@ -181,22 +185,28 @@ export function LandingExperience({
       const entry = next > current ? -100 : 100;
       incoming.setAttribute("data-sliding", "");
       root!.setAttribute("data-transitioning", "");
-      transition = gsap.timeline({
-        defaults: {
-          duration: 0.32,
-          ease: "power1.inOut",
-        },
-        onComplete: settle,
-      }).fromTo(incoming, {
-        xPercent: entry,
-      }, {
-        xPercent: 0,
-      }, 0)
-        .fromTo(outgoing, {
-          xPercent: 0,
-        }, {
-          xPercent: -entry,
-        }, 0);
+      const options: KeyframeAnimationOptions = {
+        duration: 320,
+        easing: "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+        fill: "both",
+      };
+      const incomingSlide = incoming.animate({
+        transform: [
+          `translateX(${entry}%)`,
+          "translateX(0)",
+        ],
+      }, options);
+      const outgoingSlide = outgoing.animate({
+        transform: [
+          "translateX(0)",
+          `translateX(${-entry}%)`,
+        ],
+      }, options);
+      transition = [
+        incomingSlide,
+        outgoingSlide,
+      ];
+      outgoingSlide.onfinish = settle;
     }
 
     function switchSection(index: number) {
@@ -234,7 +244,8 @@ export function LandingExperience({
     }
 
     function horizontalScroller(target: EventTarget | null) {
-      return target instanceof Element ? target.closest("[data-horizontal-scroll]") : null;
+      const scroller = target instanceof Element ? target.closest("[data-horizontal-scroll]") : null;
+      return scroller && scroller.scrollWidth > scroller.clientWidth ? scroller : null;
     }
 
     function onWheel(event: WheelEvent) {
@@ -383,7 +394,7 @@ export function LandingExperience({
 
     return () => {
       observer.disconnect();
-      transition?.revert();
+      stopTransition();
       for (const panel of panels) {
         panel.inert = false;
         panel.removeAttribute("data-sliding");

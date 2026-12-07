@@ -27,7 +27,7 @@ export function OfferCard({
   offer: SpendOffer;
 }) {
   return (
-    <li className={"border-gradient flex w-[min(16.625rem,85%)] shrink-0 snap-start flex-col rounded-[1.625rem] bg-white/8 p-1.5"}>
+    <li className={"group/offer border-gradient flex w-[min(16.625rem,85%)] shrink-0 snap-start flex-col rounded-[1.625rem] bg-white/8 p-1.5"}>
       <OfferImage offer={offer} />
       <div className={"flex flex-1 flex-col gap-2 p-1.5 pt-3 text-sm leading-6"}>
         <div className={"flex items-start justify-between gap-2"}>

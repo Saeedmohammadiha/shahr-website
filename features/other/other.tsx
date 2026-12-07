@@ -28,7 +28,7 @@ export function OtherContent() {
       <Tabs
         defaultValue={"faq"}
         label={"سایر"}
-        listClassName={"max-w-[38.625rem] grid-cols-2 rounded-3xl sm:grid-cols-4 sm:rounded-full"}
+        listClassName={"max-w-[38.625rem] grid-cols-4 rounded-full"}
         panelClassName={"mt-6"}
         sections={
           [

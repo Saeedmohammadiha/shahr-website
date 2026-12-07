@@ -27,6 +27,8 @@ const offerActions = {
   festival: "مشاهده جزئیات",
 };
 
+const offerHover = "group-hover/offer:bg-[#a0313b]/40";
+
 export function OfferAction({
   kind, offer,
 }: {
@@ -43,12 +45,12 @@ export function OfferAction({
 
   if (kind !== "festival") {
     return site.appUrl
-      ? <a aria-label={label} className={`${buttonStyles.spendOffer} cursor-pointer after:absolute after:inset-0 hover:bg-[#a0313b]/40`} href={site.appUrl}>{content}</a>
+      ? <a aria-label={label} className={`${buttonStyles.spendOffer} ${offerHover} cursor-pointer after:absolute after:inset-0`} href={site.appUrl}>{content}</a>
       : <Button aria-label={label} className={"cursor-not-allowed"} disabled variant={"spendOffer"}>{content}</Button>;
   }
 
   const button = (
-    <Button aria-label={label} className={"relative z-10 cursor-pointer hover:bg-[#a0313b]/40"} variant={"spendOffer"}>
+    <Button aria-label={label} className={`relative z-10 cursor-pointer ${offerHover}`} variant={"spendOffer"}>
       {content}
     </Button>
   );

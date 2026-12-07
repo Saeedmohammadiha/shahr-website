@@ -45,8 +45,9 @@ export async function EarnContent() {
           <Image
             alt={""}
             className={"absolute inset-0 size-full object-contain"}
+            fetchPriority={"high"}
             height={1033}
-            preload
+            loading={"eager"}
             sizes={"(min-width: 48rem) min(58vw, 51.875rem), min(calc(120vw - 3rem), 32rem)"}
             src={"/shahr/hero.webp"}
             width={1522}

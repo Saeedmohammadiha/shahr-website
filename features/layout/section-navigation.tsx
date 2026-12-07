@@ -41,6 +41,7 @@ export function SectionNavigation({
                     alt={""}
                     className={`${sectionImageStyles} ${iconPosition}`}
                     height={icon === "earn" ? 192 : 64}
+                    sizes={icon === "earn" ? "(min-width: 48rem) 256px, 160px" : undefined}
                     src={`/shahr/nav-${icon}.webp`}
                     width={icon === "earn" ? 256 : 64}
                   />
@@ -55,9 +56,8 @@ export function SectionNavigation({
                   isActive && (
                     <svg aria-hidden className={"pointer-events-none absolute -inset-px size-[calc(100%+2px)] overflow-visible"} focusable={"false"}>
                       <rect
-                        className={"size-[calc(100%-2px)] fill-none stroke-[#fff3da] stroke-2 [stroke-dasharray:var(--section-progress,0)_100]"}
+                        className={"size-[calc(100%-2px)] fill-none stroke-[#fff3da] stroke-2 [ry:calc(50%-1px)] [stroke-dasharray:var(--section-progress,0)_100]"}
                         pathLength={100}
-                        rx={30}
                         x={1}
                         y={1}
                       />
