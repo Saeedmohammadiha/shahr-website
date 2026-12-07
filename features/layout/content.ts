@@ -1,4 +1,4 @@
-export const navigationItems = [
+export const sections = [
   {
     id: "earn",
     label: "کسب سیتی کوین",
@@ -7,10 +7,10 @@ export const navigationItems = [
     id: "spend",
     label: "خرج سیتی کوین",
   },
-  {
-    id: "gallery",
-    label: "تصاویر",
-  },
+  // {
+  //   id: "gallery",
+  //   label: "تصاویر",
+  // },
   {
     id: "news",
     label: "خبرها",
@@ -20,9 +20,5 @@ export const navigationItems = [
     label: "سایر",
   },
 ] as const;
-
-export const sections = navigationItems.filter((item) => {
-  return item.id !== "gallery";
-});
 
 export type SectionId = (typeof sections)[number]["id"];
