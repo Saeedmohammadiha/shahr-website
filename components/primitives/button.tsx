@@ -7,7 +7,7 @@ import {
 
 const headerButtonStyles = "grid min-h-12 shrink-0 place-items-center rounded-full border text-sm text-white";
 
-const buttonStyles = {
+export const buttonStyles = {
   callToAction: "mt-6 inline-flex min-h-12 min-w-[13.625rem] items-center justify-between gap-3 rounded-full bg-login py-1 ps-4 pe-1 font-bold shadow-[0_0_22px_rgb(235_30_49_/_30%)] md:min-w-[14.5625rem]",
   primary: `${headerButtonStyles} border-transparent bg-login px-6 font-bold`,
   secondary: `${headerButtonStyles} border-white/25 bg-white/10`,

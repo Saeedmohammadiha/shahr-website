@@ -1,6 +1,9 @@
 import Image from "next/image";
 import {
-  Button,
+  site,
+} from "../../app/site";
+import {
+  Button, buttonStyles,
 } from "../../components/primitives/button";
 import {
   Typography,
@@ -16,6 +19,14 @@ export async function EarnContent() {
   const {
     groups, sample,
   } = await getEarnActivities();
+  const loginContent = (
+    <>
+      {"ورود به باشگاه مشتریان"}
+      <span className={"grid size-8 shrink-0 place-items-center rounded-full bg-white"}>
+        <Image alt={""} height={20} src={"/shahr/arrow.svg"} width={20} />
+      </span>
+    </>
+  );
   const intro = (
     <div className={"mb-8"}>
       <Typography as={"h2"} variant={"heading"}>
@@ -48,12 +59,11 @@ export async function EarnContent() {
           <Typography as={"p"} className={"mt-4 max-w-[21rem] md:max-w-none"} variant={"lead"}>
             {"با فعالیت‌های بانکی و همراهی با باشگاه مشتریان بانک شهر، سیتی کوین جمع کنید و آن را برای جوایز، تخفیف‌ها، قرعه‌کشی‌ها و فرصت‌های ویژه به کار بگیرید."}
           </Typography>
-          <Button className={"cursor-pointer"} disabled variant={"callToAction"}>
-            {"ورود به باشگاه مشتریان"}
-            <span className={"grid size-8 shrink-0 place-items-center rounded-full bg-white"}>
-              <Image alt={""} height={20} src={"/shahr/arrow.svg"} width={20} />
-            </span>
-          </Button>
+          {
+            site.appUrl
+              ? <a className={`${buttonStyles.callToAction} cursor-pointer`} href={site.appUrl}>{loginContent}</a>
+              : <Button className={"cursor-not-allowed"} disabled variant={"callToAction"}>{loginContent}</Button>
+          }
         </div>
       </div>
       <div className={"landing-width grid gap-12 pt-7 pb-8 md:gap-10 md:pt-[1.0625rem]"}>

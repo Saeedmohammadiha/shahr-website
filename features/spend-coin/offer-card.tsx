@@ -1,4 +1,7 @@
 import {
+  site,
+} from "../../app/site";
+import {
   Typography,
 } from "../../components/primitives/typography";
 import {
@@ -28,7 +31,13 @@ export function OfferCard({
       <OfferImage offer={offer} />
       <div className={"flex flex-1 flex-col gap-2 p-1.5 pt-3 text-sm leading-6"}>
         <div className={"flex items-start justify-between gap-2"}>
-          <Typography as={"h3"} className={"text-base font-bold"}>{offer.title}</Typography>
+          <Typography as={"h3"} className={"text-base font-bold"}>
+            {
+              kind === "festival" && site.appUrl
+                ? <a className={"cursor-pointer after:absolute after:inset-0"} href={site.appUrl}>{offer.title}</a>
+                : offer.title
+            }
+          </Typography>
           <OfferStatus status={offer.status} />
         </div>
         {offer.description && <Typography as={"p"} className={"text-white/75"}>{offer.description}</Typography>}

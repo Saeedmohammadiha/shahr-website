@@ -1,6 +1,9 @@
 import Image from "next/image";
 import {
-  Button,
+  site,
+} from "../../app/site";
+import {
+  Button, buttonStyles,
 } from "../../components/primitives/button";
 import {
   Dialog,
@@ -30,21 +33,25 @@ export function OfferAction({
   kind: OfferKind;
   offer: SpendOffer;
 }) {
-  const button = (
-    <Button
-      aria-label={`${offerActions[kind]}: ${offer.title}`}
-      className={"cursor-pointer enabled:hover:bg-[#a0313b]/40"}
-      disabled={kind !== "festival"}
-      variant={"spendOffer"}
-    >
+  const label = `${offerActions[kind]}: ${offer.title}`;
+  const content = (
+    <>
       {offerActions[kind]}
       <Image alt={""} height={16} src={"/shahr/more-arrow.svg"} width={16} />
-    </Button>
+    </>
   );
 
   if (kind !== "festival") {
-    return button;
+    return site.appUrl
+      ? <a aria-label={label} className={`${buttonStyles.spendOffer} cursor-pointer after:absolute after:inset-0 hover:bg-[#a0313b]/40`} href={site.appUrl}>{content}</a>
+      : <Button aria-label={label} className={"cursor-not-allowed"} disabled variant={"spendOffer"}>{content}</Button>;
   }
+
+  const button = (
+    <Button aria-label={label} className={"relative z-10 cursor-pointer hover:bg-[#a0313b]/40"} variant={"spendOffer"}>
+      {content}
+    </Button>
+  );
 
   return (
     <Dialog closeLabel={"بستن"} title={offer.title} trigger={button}>

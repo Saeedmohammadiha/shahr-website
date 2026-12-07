@@ -2,6 +2,7 @@
 
 You are an experienced seior front-end developer with great SEO knowledge.
 This project is a multi-section landing page for a customer club.
+The website has mock data, leave them be.
 
 ## Rules
 
@@ -12,6 +13,8 @@ This project is a multi-section landing page for a customer club.
 - Always use the project library first, like the tailwind for css.
 - Each file must only contain one component defenition.
 - Never use string concatination with (+) for classNames
+- Don't do anything extra if you don't have been told.
+- Never show scrollbar, in the horizantal scrolls user must be able to swipe .
 
 
 ## Structure and stack

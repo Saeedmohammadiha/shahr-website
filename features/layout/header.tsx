@@ -1,6 +1,9 @@
 import Image from "next/image";
 import {
-  Button,
+  site,
+} from "../../app/site";
+import {
+  Button, buttonStyles,
 } from "../../components/primitives/button";
 import {
   SocialLinks,
@@ -13,11 +16,15 @@ export function LandingHeader() {
         <Image alt={"باشگاه مشتریان بانک شهر"} height={40} loading={"eager"} src={"/shahr/logo.webp"} width={40} />
       </div>
       <div className={"flex items-center gap-2"}>
-        <Button aria-label={"پشتیبانی"} className={"size-12 cursor-pointer border-gradient"} disabled variant={"secondary"}>
+        {/* <Button aria-label={"پشتیبانی"} className={"size-12 cursor-pointer border-gradient"} disabled variant={"secondary"}>
           <Image alt={""} height={24} src={"/shahr/support.svg"} width={24} />
-        </Button>
+        </Button> */}
         <SocialLinks />
-        <Button className={"cursor-pointer border-gradient"} disabled variant={"primary"}>{"ورود"}</Button>
+        {
+          site.appUrl
+            ? <a className={`${buttonStyles.primary} cursor-pointer border-gradient`} href={site.appUrl}>{"ورود"}</a>
+            : <Button className={"cursor-not-allowed border-gradient"} disabled variant={"primary"}>{"ورود"}</Button>
+        }
       </div>
     </header>
   );
