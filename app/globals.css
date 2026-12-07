@@ -109,6 +109,14 @@
 }
 
 @layer base {
+  * {
+    @apply scrollbar-none;
+  }
+
+  *::-webkit-scrollbar {
+    @apply hidden;
+  }
+
   :focus-visible {
     @apply outline-2 outline-offset-3 outline-[#ff8190];
   }

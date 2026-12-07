@@ -15,7 +15,7 @@ export function OfferList({
   return (
     <div
       aria-label={label}
-      className={"snap-x snap-proximity overflow-x-auto overscroll-x-contain rounded-[1.625rem] pb-3 [scrollbar-color:#835653_transparent] focus-visible:-outline-offset-2"}
+      className={"snap-x snap-proximity overflow-x-auto overscroll-x-contain rounded-[1.625rem] pb-3 focus-visible:-outline-offset-2"}
       data-horizontal-scroll={""}
       role={"region"}
       tabIndex={0}

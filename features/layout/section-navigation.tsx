@@ -23,7 +23,7 @@ export function SectionNavigation({
       aria-label={"بخش‌های باشگاه"}
       className={"section-navigation fixed inset-x-0 bottom-0 z-10 flex min-h-(--navigation-height) items-center bg-paper pb-[env(safe-area-inset-bottom)] before:pointer-events-none before:absolute before:inset-x-0 before:bottom-full before:h-7 before:bg-linear-[transparent,var(--color-paper)] group-data-enhanced/landing:relative"}
     >
-      <ul className={"landing-width flex items-center gap-2.5 overflow-x-auto py-1 scrollbar-none md:gap-3 md:pb-3"}>
+      <ul className={"landing-width flex items-center gap-2.5 overflow-x-auto py-1 scrollbar-none [&::-webkit-scrollbar]:hidden max-md:w-full max-md:touch-pan-x max-md:touch-pinch-zoom max-md:overscroll-x-contain max-md:px-5 md:gap-3 md:pb-3"}>
         {
           navigationItems.map(({
             id: icon, label,
