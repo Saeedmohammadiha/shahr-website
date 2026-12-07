@@ -1,0 +1,12 @@
+.agents
+.aws
+.cache
+.codex
+.env*
+.git
+.next
+.vscode
+node_modules
+out
+*.tsbuildinfo
+next-env.d.ts
