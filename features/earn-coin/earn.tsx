@@ -16,9 +16,7 @@ import {
 } from "./data";
 
 export async function EarnContent() {
-  const {
-    groups, sample,
-  } = await getEarnActivities();
+  const groups = await getEarnActivities();
   const loginContent = (
     <>
       {"ورود به باشگاه مشتریان"}
@@ -70,7 +68,7 @@ export async function EarnContent() {
       <div className={"landing-width grid gap-12 pt-7 pb-8 md:gap-10 md:pt-[1.0625rem]"}>
         {
           groups.map((group, index) => {
-            return <ActivityGroup group={group} intro={index === 0 ? intro : undefined} key={group.id} sample={sample} />;
+            return <ActivityGroup group={group} intro={index === 0 ? intro : undefined} key={group.id} />;
           })
         }
       </div>

@@ -1,47 +1,43 @@
-// The mock news cards repeat thumbnails, but each article has its own ID.
-const newsThumbnails = {
-  1: "studio",
-  10: "city",
-  11: "podcast",
-  12: "studio",
-  13: "studio",
-  14: "city",
-  15: "podcast",
-  16: "studio",
-  17: "studio",
-  18: "city",
-  19: "podcast",
-  2: "newspaper",
-  20: "studio",
-  3: "city",
-  4: "podcast",
-  5: "studio",
-  6: "city",
-  7: "podcast",
-  8: "studio",
-  9: "studio",
-} as const;
+export interface NewsArticle {
+  description: string;
+  id: string;
+  image?: string;
+  sourceUrl: string;
+  title: string;
+}
 
-const sampleNewsBody = [
-  "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ و با استفاده از طراحان گرافیک است.",
-  "چاپگرها و متون بلکه روزنامه و مجله در ستون و سطر آنچنان که لازم است و برای شرایط فعلی تکنولوژی مورد نیاز و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می‌باشد.",
-] as const;
-
-export const newsArticles = Object.entries(newsThumbnails).map(([
-  id,
-  thumbnail,
-]) => {
-  return {
-    body: sampleNewsBody,
-    description: sampleNewsBody[0],
-    id,
-    image: `/shahr/news/${thumbnail}.webp`,
-    readingTime: "۵ دقیقه زمان مطالعه",
-    title: "لورم ایپسوم متن ساختگی",
-  };
-});
-
-export type NewsArticle = (typeof newsArticles)[number];
+export const newsArticles: readonly NewsArticle[] = [
+  {
+    description: "بانک شهر و شرکت‌های تابعه در نمایشگاه الکامپ، محصولات و راهکارهای خود در حوزه بانکداری دیجیتال و فناوری اطلاعات را معرفی کردند.",
+    id: "1",
+    sourceUrl: "https://www.shahr-bank.ir/fa/news/172948-حضور-بانک-شهر-شرکت.html",
+    title: "حضور بانک شهر و شرکت‌های تابعه در بیست‌ونهمین نمایشگاه بین‌المللی الکامپ",
+  },
+  {
+    description: "سهامداران بانک شهر می‌توانند برای پیگیری اطلاعات سهام و مطالبات خود از سامانه سجام، پورتال سهامداران یا ارتباط مستقیم با اداره سهام استفاده کنند.",
+    id: "2",
+    sourceUrl: "https://www.shahr-bank.ir/fa/news/167538-اعلام-کانال.html",
+    title: "اعلام کانال‌های ارتباطی بانک شهر برای اطلاع‌رسانی به سهامداران",
+  },
+  {
+    description: "بانک شهر امکان وکالتی کردن حساب را برای متقاضیان خرید خودروهای وارداتی از طریق سامانه اتونوین فراهم کرد.",
+    id: "3",
+    sourceUrl: "https://www.shahr-bank.ir/fa/news/166673-آمادگی-بانک-شهر-برای-وکالتی-کردن-حساب-های-متقاضیان-خرید-خودروهای-وارداتی-از-طریق-سامانه-اتونوین.html",
+    title: "آمادگی بانک شهر برای وکالتی کردن حساب متقاضیان خرید خودروهای وارداتی از طریق اتونوین",
+  },
+  {
+    description: "بانک شهر و شرکت‌های زیرمجموعه در نمایشگاه تراکنش ایران دستاوردهای خود را در حوزه بانکداری دیجیتال ارائه کردند و در نشست‌های تخصصی حضور یافتند.",
+    id: "4",
+    sourceUrl: "https://www.shahr-bank.ir/fa/news/197495-حضور-بانک-شهر-در-دوازدهمین-نمایشگاه.html",
+    title: "حضور بانک شهر در دوازدهمین نمایشگاه «تراکنش ایران»",
+  },
+  {
+    description: "بانک شهر دو گواهینامه بین‌المللی مرتبط با آموزش سازمانی و توسعه شایستگی‌های کارکنان را دریافت کرد.",
+    id: "5",
+    sourceUrl: "https://www.shahr-bank.ir/fa/news/209274-موفقیت-بانک-شهر-در-دریافت-گواهینامه.html",
+    title: "دریافت گواهینامه‌های بین‌المللی ISO 10015 و ISO 29993 توسط بانک شهر",
+  },
+];
 
 export function getNewsArticle(id: string) {
   return newsArticles.find((article) => {

@@ -1,17 +1,11 @@
 import "server-only";
 import {
-  activityGroups, activitySample,
+  activityGroups,
 } from "./fixtures";
 import {
-  type ActivityData, type ActivityGroupData,
+  type ActivityGroupData,
 } from "./types";
 
-export function getEarnActivities(): Promise<{
-  groups: readonly ActivityGroupData[];
-  sample: ActivityData;
-}> {
-  return Promise.resolve({
-    groups: activityGroups,
-    sample: activitySample,
-  });
+export function getEarnActivities(): Promise<readonly ActivityGroupData[]> {
+  return Promise.resolve(activityGroups);
 }

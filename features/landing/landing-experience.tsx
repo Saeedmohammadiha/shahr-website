@@ -291,6 +291,10 @@ export function LandingExperience({
 
       const horizontal = point.clientX - start.x;
       const vertical = start.y - point.clientY;
+      if (Math.max(Math.abs(horizontal), Math.abs(vertical)) < 8) {
+        return;
+      }
+
       const isHorizontal = Math.abs(horizontal) > Math.abs(vertical);
       if (isHorizontal && start.horizontalScroll) {
         return;

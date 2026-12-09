@@ -1,13 +1,14 @@
 import Image from "next/image";
 
 export function CoinBadge({
-  amount, iconSrc,
+  amount, iconSrc, plain,
 }: {
   amount: string;
   iconSrc?: string;
+  plain?: boolean;
 }) {
   return (
-    <span className={"inline-flex min-h-8 items-center justify-center gap-1 rounded-full bg-[#725019]/40 px-2 text-sm font-bold whitespace-nowrap text-[#ffb518]"} dir={"ltr"}>
+    <span className={`inline-flex min-h-8 items-center justify-center gap-1 rounded-full px-2 text-sm font-bold whitespace-nowrap text-[#ffb518] ${plain ? "" : "bg-[#725019]/40"}`} dir={"ltr"}>
       {
         iconSrc
           ? <Image alt={""} className={"size-6.5 shrink-0"} height={26} src={iconSrc} width={26} />

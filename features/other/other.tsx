@@ -10,16 +10,9 @@ import {
 import {
   Typography,
 } from "../../components/primitives/typography";
-
-const answer = "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است.";
-const questions = [
-  answer,
-  answer,
-  "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ است.",
-  "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپراحان گرافیک است.",
-  answer,
-  "لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت استفاده از طراحان گرافیک است.",
-];
+import {
+  faqItems,
+} from "./content";
 
 export function OtherContent() {
   return (
@@ -48,17 +41,7 @@ export function OtherContent() {
               value: "rules",
             },
             {
-              content: (
-                <Accordion items={
-                  questions.map((question) => {
-                    return {
-                      answer: answer.repeat(4),
-                      question,
-                    };
-                  })
-                }
-                />
-              ),
+              content: <Accordion items={faqItems} />,
               label: "سوالات متداول",
               value: "faq",
             },

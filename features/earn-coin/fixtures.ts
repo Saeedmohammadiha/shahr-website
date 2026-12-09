@@ -1,33 +1,33 @@
 import {
-  type ActivityData, type ActivityGroupData,
+  accountActivities, transactionActivities,
+} from "./banking-activities";
+import {
+  nonBankingActivities,
+} from "./non-banking-activities";
+import {
+  type ActivityGroupData,
 } from "./types";
 
 export const activityGroups: readonly ActivityGroupData[] = [
   {
+    activities: accountActivities,
     collapsible: true,
-    count: 10,
     first: 1,
     id: "banking",
     title: "خدمات بانکی",
   },
   {
+    activities: transactionActivities,
     collapsible: true,
-    count: 12,
-    first: 9,
+    first: accountActivities.length + 1,
     id: "other-banking",
     title: "سایر خدمات بانکی",
   },
   {
-    collapsible: false,
-    count: 5,
+    activities: nonBankingActivities,
+    collapsible: true,
     first: 1,
     id: "non-banking",
     title: "فعالیت‌های غیر بانکی",
   },
 ];
-
-export const activitySample: ActivityData = {
-  calculation: "هر افتتاح حساب حضوری ۱۰۰ سیتی کوین",
-  monthlyLimit: "۱۰۰",
-  title: "سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند.",
-};

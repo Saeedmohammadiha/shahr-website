@@ -13,11 +13,13 @@ export function Accordion({
   }[];
 }) {
   return (
-    <BaseAccordion.Root defaultValue={
-      [
-        "0",
-      ]
-    }
+    <BaseAccordion.Root
+      defaultValue={
+        [
+          "0",
+        ]
+      }
+      keepMounted
     >
       {
         items.map(({

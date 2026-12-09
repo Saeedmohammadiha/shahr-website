@@ -12,24 +12,40 @@ import {
 } from "./types";
 
 export function ActivityCards({
-  numbers, sample,
+  activities,
 }: {
-  numbers: number[];
-  sample: ActivityData;
+  activities: readonly ({
+    number: number;
+  } & ActivityData)[];
 }) {
   return (
-    <ol className={"grid gap-4"}>
+    <ol className={"grid gap-4"} start={activities[0]?.number}>
       {
-        numbers.map((number) => {
+        activities.map(({
+          annualLimit, calculation, monthlyLimit, number, title,
+        }) => {
           const iconSrc = number === 2 ? "/shahr/coin-card-two.svg" : number === 3 ? "/shahr/coin-card-three.svg" : undefined;
 
           return (
             <ActivityCard
-              calculation={sample.calculation}
+              calculation={calculation}
               key={number}
-              limit={<CoinBadge amount={sample.monthlyLimit} iconSrc={iconSrc} />}
+              limits={
+                (
+                  <>
+                    <span className={"inline-flex items-center gap-1.5"}>
+                      {"سقف ماهانه"}
+                      <CoinBadge amount={persianNumber.format(monthlyLimit)} iconSrc={iconSrc} />
+                    </span>
+                    <span className={"inline-flex items-center gap-1.5"}>
+                      {"سقف سالانه"}
+                      <CoinBadge amount={persianNumber.format(annualLimit)} />
+                    </span>
+                  </>
+                )
+              }
               number={persianNumber.format(number)}
-              title={sample.title}
+              title={title}
             />
           );
         })

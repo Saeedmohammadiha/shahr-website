@@ -1,12 +1,13 @@
 export interface ActivityData {
+  annualLimit: number;
   calculation: string;
-  monthlyLimit: string;
+  monthlyLimit: number;
   title: string;
 }
 
 export interface ActivityGroupData {
+  activities: readonly ActivityData[];
   collapsible: boolean;
-  count: number;
   first: number;
   id: string;
   title: string;

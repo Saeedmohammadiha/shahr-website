@@ -18,20 +18,20 @@ import {
   persianNumber,
 } from "./format";
 import {
-  type ActivityData, type ActivityGroupData,
+  type ActivityGroupData,
 } from "./types";
 
 export function ActivityGroup({
-  group, intro, sample,
+  group, intro,
 }: {
   group: ActivityGroupData;
   intro?: ReactNode;
-  sample: ActivityData;
 }) {
-  const numbers = Array.from({
-    length: group.count,
-  }, (_, index) => {
-    return group.first + index;
+  const activities = group.activities.map((activity, index) => {
+    return {
+      ...activity,
+      number: group.first + index,
+    };
   });
   const titleId = `${group.id}-title`;
 
@@ -42,7 +42,7 @@ export function ActivityGroup({
         {group.title}
       </Typography>
       <div className={"md:hidden"}>
-        <ActivityCards numbers={group.collapsible ? numbers.slice(0, 3) : numbers} sample={sample} />
+        <ActivityCards activities={group.collapsible ? activities.slice(0, 3) : activities} />
         {
           group.collapsible && (
             <details className={"group/activities mt-4"}>
@@ -51,7 +51,7 @@ export function ActivityGroup({
                 <span className={"hidden group-open/activities:inline"}>{"کمتر"}</span>
                 <Image alt={""} className={"group-open/activities:rotate-180"} height={20} src={"/shahr/more-arrow.svg"} width={20} />
               </summary>
-              <ActivityCards numbers={numbers.slice(3)} sample={sample} />
+              <ActivityCards activities={activities.slice(3)} />
             </details>
           )
         }
@@ -62,18 +62,22 @@ export function ActivityGroup({
             <th scope={"col"}><span className={"sr-only"}>{"شماره"}</span></th>
             <th scope={"col"}>{"عنوان فعالیت"}</th>
             <th scope={"col"}>{"نحوه محاسبه سیتی کوین"}</th>
-            <th scope={"col"}>{"سقف ماهیانه"}</th>
+            <th className={"px-0 text-center!"} scope={"col"}>{"سقف ماهانه"}</th>
+            <th scope={"col"}>{"سقف سالانه"}</th>
           </tr>
         </thead>
         <tbody>
           {
-            numbers.map((number) => {
+            activities.map(({
+              annualLimit, calculation, monthlyLimit, number, title,
+            }) => {
               return (
-                <tr key={number}>
+                <tr className={"h-21 lg:h-17 xl:h-12"} key={number}>
                   <th className={"w-14 text-center"} scope={"row"}>{persianNumber.format(number)}</th>
-                  <td className={"pe-3"}><ActivityCell>{sample.title}</ActivityCell></td>
-                  <td className={"w-[21%] pe-3 text-center"}><ActivityCell>{sample.calculation}</ActivityCell></td>
-                  <td className={"w-21"}><CoinBadge amount={sample.monthlyLimit} /></td>
+                  <ActivityCell>{title}</ActivityCell>
+                  <ActivityCell className={"w-[21%] text-center"}>{calculation}</ActivityCell>
+                  <ActivityCell limit><CoinBadge amount={persianNumber.format(monthlyLimit)} plain /></ActivityCell>
+                  <ActivityCell limit><CoinBadge amount={persianNumber.format(annualLimit)} plain /></ActivityCell>
                 </tr>
               );
             })
