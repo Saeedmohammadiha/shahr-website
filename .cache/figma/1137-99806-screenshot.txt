@@ -1,0 +1,7 @@
+{
+  "width": 1024,
+  "height": 980,
+  "format": "png",
+  "original_width": 11829,
+  "original_height": 11306
+}

@@ -1,0 +1,560 @@
+<frame id="1137:124492" name="Frame 48096553" x="6268" y="629" width="1440" height="840">
+  <frame id="1137:124493" name="Shahr club landing page" x="0" y="0" width="1440" height="840">
+    <frame id="1137:124494" name="Mask group" x="0" y="0" width="1440" height="699">
+      <rounded-rectangle id="1137:124495" name="Rectangle 2017" x="0" y="0.00002104043960571289" width="1440" height="699" />
+      <frame id="1137:124496" name="Frame 48096453" x="0" y="0" width="1440" height="668">
+        <rounded-rectangle id="1137:124497" name="Rectangle 2019" x="0" y="0" width="1442" height="574" />
+        <frame id="1137:124498" name="Group 6956" x="0" y="0" width="1440" height="499.930908203125">
+          <rounded-rectangle id="1137:124499" name="Screenshot 1405-05-10 at 18.44.08 1" x="0" y="0" width="480" height="499.9307861328125" />
+          <rounded-rectangle id="1137:124500" name="Screenshot 1405-05-10 at 18.44.08 2" x="480.0001220703125" y="0.00013306930486578494" width="480" height="499.9307861328125" />
+          <rounded-rectangle id="1137:124501" name="Screenshot 1405-05-10 at 18.44.08 3" x="960" y="0.00013306930486578494" width="480" height="499.9307861328125" />
+        </frame>
+        <rounded-rectangle id="1137:124502" name="Rectangle 2018" x="0" y="0" width="1442" height="690" />
+      </frame>
+    </frame>
+    <ellipse id="1137:124503" name="Ellipse 344" x="651" y="-610" width="1315" height="1350" />
+    <frame id="1137:124504" name="Group 48096493" x="67" y="-660" width="1250" height="626.4692993164062">
+      <frame id="1137:124505" name="Mask group" x="67" y="-623.46875" width="823" height="589.9380493164062">
+        <rounded-rectangle id="1137:124506" name="Rectangle 2024" x="67" y="-623.4687823951244" width="823" height="589.9380493164062" />
+        <frame id="1137:124507" name="Mask group" x="49.31226348876953" y="-623.4687823951244" width="844.333984375" height="590.1669921875">
+          <frame id="1137:124508" name="Mask group" x="49.31216089427471" y="-623.4687823951242" width="844.333984375" height="590.1669921875">
+            <boolean-operation id="1137:124509" name="Subtract" x="49.31216089427471" y="-623.4687823951242" width="844.333984375" height="590.1669921875">
+              <rounded-rectangle id="1137:124510" name="Rectangle 2010" x="49.31216089427471" y="-623.4687823951242" width="844.3335571289062" height="590.1669921875" />
+              <ellipse id="1137:124511" name="Ellipse 342" x="762.061245366931" y="-497.8654880225656" width="113.64112091064453" height="113.64112091064453" />
+              <ellipse id="1137:124512" name="Ellipse 343" x="327.4332546442747" y="-594.5605792701242" width="113.64112091064453" height="113.64112091064453" />
+            </boolean-operation>
+            <rounded-rectangle id="1137:124513" name="1a26779f-9d2e-48ee-97bb-58241dff7632 1" x="49.31216089427471" y="-596.5361652076242" width="829.8568115234375" height="563.2339477539062" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:124514" name="Frame 24" x="1066" y="-486" width="233.26174926757812" height="48.261749267578125">
+        <frame id="1137:124515" name="Frame 48096497" x="4" y="4" width="40.26175308227539" height="40.261749267578125">
+          <instance id="1137:124516" name="arrow-left" x="10.274658203125" y="10" width="20.261752787815198" height="20.26174902591083" />
+        </frame>
+        <text id="1137:124517" name="Symbol" x="54.26175308227539" y="12.630874633789062" width="155" height="23" />
+      </frame>
+      <text id="1137:124518" name="هر سیتی کوین، یک قدم تا جایزه!" x="672" y="-660" width="645" height="69" />
+      <text id="1137:124519" name="با فعالیت‌های بانکی و همراهی با باشگاه مشتریان بانک شهر، سیتی کوین جمع کنید و آن را برای جوایز، تخفیف‌ها، قرعه‌کشی‌ها و فرصت‌های ویژه به کار بگیرید." x="637" y="-575" width="662" height="64" />
+    </frame>
+    <text id="1137:124520" name="تصاویر" x="-112" y="94" width="91" height="46" />
+    <frame id="1137:124521" name="Frame 30" x="142" y="-159" width="1157.3671875" height="122">
+      <text id="1137:124522" name="با فعالیت‌های بانکی و غیربانکی، سیتی کوین جمع کن!" x="643.3671875" y="0" width="514" height="34" />
+      <text id="1137:124523" name="اعضای محترم باشگاه می‌توانند با انجام فعالیت‌های بانکی و غیربانکی، با استفاده از کارت‌ها و حساب‌های بانک شهر یا کارت‌های عضو شتاب که در پروفایل کاربری خود معرفی کرده‌اند، سیتی‌کوین کسب نموده و از مزایای ارزشمند باشگاه بهره‌مند شوند. «سیتی‌کوین» مربوط به هر یک از خدمات بانکی به شرح جدول زیر است:" x="0" y="58" width="1157.3671875" height="64" />
+    </frame>
+    <text id="1137:124524" name="صصص" x="-1238" y="104" width="1157.3671875" height="34" />
+    <frame id="1137:124525" name="۱۲۳" x="-1238" y="168" width="1157.3671875" height="246">
+      <frame id="1137:124526" name="Frame 48096515" x="-1238" y="212" width="1157.3671875" height="202">
+        <frame id="1137:124527" name="Frame 48096524" x="0" y="0" width="1157.3671875" height="34">
+          <frame id="1137:124528" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+            <frame id="1137:124529" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+              <frame id="1137:124530" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+              <text id="1137:124684" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+            </frame>
+          </frame>
+          <frame id="1137:124685" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+            <text id="1137:124686" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+          </frame>
+          <frame id="1137:124687" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+            <text id="1137:124688" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+          </frame>
+          <frame id="1137:124689" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+            <text id="1137:124690" name="۱" x="19.5" y="5" width="6" height="24" />
+          </frame>
+        </frame>
+        <frame id="1137:124691" name="Frame 48096525" x="0" y="42" width="1157.3671875" height="34">
+          <frame id="1137:124692" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+            <frame id="1137:124693" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+              <frame id="1137:124694" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+              <text id="1137:124848" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+            </frame>
+          </frame>
+          <frame id="1137:124849" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+            <text id="1137:124850" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+          </frame>
+          <frame id="1137:124851" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+            <text id="1137:124852" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+          </frame>
+          <frame id="1137:124853" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+            <text id="1137:124854" name="۲" x="17.5" y="5" width="10" height="24" />
+          </frame>
+        </frame>
+        <frame id="1137:124855" name="Frame 48096526" x="0" y="84" width="1157.3671875" height="34">
+          <frame id="1137:124856" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+            <frame id="1137:124857" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+              <frame id="1137:124858" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+              <text id="1137:125012" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+            </frame>
+          </frame>
+          <frame id="1137:125013" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+            <text id="1137:125014" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+          </frame>
+          <frame id="1137:125015" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+            <text id="1137:125016" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+          </frame>
+          <frame id="1137:125017" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+            <text id="1137:125018" name="۳" x="16.5" y="5" width="12" height="24" />
+          </frame>
+        </frame>
+        <frame id="1137:125019" name="Frame 48096513" x="0" y="126" width="1157.3671875" height="34">
+          <frame id="1137:125020" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+            <frame id="1137:125021" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+              <frame id="1137:125022" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+              <text id="1137:125176" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+            </frame>
+          </frame>
+          <frame id="1137:125177" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+            <text id="1137:125178" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+          </frame>
+          <frame id="1137:125179" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+            <text id="1137:125180" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+          </frame>
+          <frame id="1137:125181" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+            <text id="1137:125182" name="۴" x="16.5" y="5" width="12" height="24" />
+          </frame>
+        </frame>
+        <frame id="1137:125183" name="Frame 48096514" x="0" y="168" width="1157.3671875" height="34">
+          <frame id="1137:125184" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+            <frame id="1137:125185" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+              <frame id="1137:125186" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+              <text id="1137:125340" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+            </frame>
+          </frame>
+          <frame id="1137:125341" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+            <text id="1137:125342" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+          </frame>
+          <frame id="1137:125343" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+            <text id="1137:125344" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+          </frame>
+          <frame id="1137:125345" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+            <text id="1137:125346" name="۵" x="16.5" y="5" width="12" height="24" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:125347" name="Group 48096490" x="-1223" y="168" width="1066.3671875" height="28">
+        <text id="1137:125348" name="عنوان فعالیت" x="-230.6328125" y="168" width="74" height="28" />
+        <text id="1137:125349" name="نحوه محاسبه سیتی کوین" x="-1055" y="168" width="139" height="28" />
+        <text id="1137:125350" name="سقف ماهیانه" x="-1223" y="168" width="75" height="28" />
+      </frame>
+    </frame>
+    <frame id="1137:125351" name="Frame 48096585" x="137" y="20" width="1158" height="48.261749267578125">
+      <frame id="1137:125352" name="Frame 48096586" x="0" y="0" width="188" height="48.261749267578125">
+        <frame id="1137:125353" name="Frame 48096549" x="0" y="0" width="80" height="48.261749267578125">
+          <text id="1137:125354" name="Symbol" x="24" y="12.630874633789062" width="32" height="23" />
+        </frame>
+        <instance id="1137:125355" name="Component 22" x="88" y="0.1308746337890625" width="100" height="48" />
+        <frame id="1137:125356" name="Component 23" x="196" y="0" width="50" height="48">
+          <instance id="1137:125357" name="headphones" x="13" y="12" width="24" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:125358" name="Frame 2147224744" x="1116" y="3.1308746337890625" width="42" height="42">
+        <frame id="1137:125359" name="Frame 2147224753" x="8.040613174438477" y="4" width="25.918773651123047" height="34">
+          <rounded-rectangle id="1137:125360" name="c6915877-e7ed-480d-8337-e51c744d6f73 1" x="-4.040613174438477" y="0" width="34" height="34" />
+        </frame>
+      </frame>
+    </frame>
+    <vector id="1137:125361" name="۲۲۱" x="993" y="745" width="149" height="60" />
+    <frame id="1137:125362" name="Frame 63" x="-1198" y="104" width="1157" height="122">
+      <frame id="1137:125363" name="Frame 48096459" x="0" y="0" width="1157" height="46">
+        <frame id="1137:125364" name="Frame 48096460" x="0" y="10" width="133.26174926757812" height="26">
+          <instance id="1137:125365" name="arrow-left" x="0.2747515141963959" y="2.869140625" width="20.261752787815112" height="20.26174902591083" />
+          <text id="1137:125366" name="مشاهده بیشتر" x="28.26175308227539" y="0" width="105" height="26" />
+        </frame>
+        <text id="1137:125367" name="جشنواره‌ها" x="1019" y="0" width="138" height="46" />
+      </frame>
+      <text id="1137:125368" name="لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است.لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است." x="0" y="58" width="1157" height="64" />
+    </frame>
+    <frame id="1137:125369" name="Frame 48096487" x="-1198" y="258" width="1157" height="468">
+      <frame id="1137:125370" name="Frame 48096488" x="0" y="0" width="1157" height="50">
+        <frame id="1137:125371" name="Frame 10" x="706" y="0" width="451" height="50">
+          <frame id="1137:125372" name="Frame 25" x="4" y="4" width="443" height="42">
+            <frame id="1137:125373" name="Frame 21" x="0" y="0" width="147.6666717529297" height="42">
+              <text id="1137:125374" name="Symbol" x="42.833335876464844" y="8" width="62" height="26" />
+            </frame>
+            <frame id="1137:125375" name="Frame 20" x="147.6666717529297" y="0" width="147.66665649414062" height="42">
+              <text id="1137:125376" name="Symbol" x="41.33332824707031" y="8" width="65" height="26" />
+            </frame>
+            <frame id="1137:125377" name="Frame 19" x="295.33331298828125" y="0" width="147.66665649414062" height="42">
+              <text id="1137:125378" name="Symbol" x="29.333328247070312" y="8" width="89" height="26" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:125379" name="Frame 62" x="0" y="66" width="1157" height="352">
+        <frame id="1137:125380" name="Frame 59" x="0" y="11" width="266" height="330">
+          <frame id="1137:125381" name="Frame 55" x="6" y="6" width="254" height="314">
+            <rounded-rectangle id="1137:125382" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:125383" name="Frame 54" x="6" y="156" width="242" height="158">
+              <frame id="1137:125384" name="Frame 42" x="0" y="0" width="242" height="32">
+                <frame id="1137:125385" name="Frame 42" x="0" y="2" width="92" height="28">
+                  <text id="1137:125386" name="در حال برگزاری" x="12" y="-2" width="68" height="32" />
+                </frame>
+                <text id="1137:125387" name="قرعه کشی غدیر" x="144" y="0" width="98" height="32" />
+              </frame>
+              <frame id="1137:125388" name="Frame 53" x="0" y="44" width="242" height="66">
+                <frame id="1137:125389" name="Frame 40" x="0" y="0" width="242" height="32">
+                  <text id="1137:125390" name="از ۲۴ تیر تا ۵ مرداد" x="0" y="0" width="106" height="32" />
+                  <text id="1137:125391" name="تاریخ:" x="209" y="0" width="33" height="32" />
+                </frame>
+                <frame id="1137:125392" name="Frame 47" x="0" y="34" width="242" height="32">
+                  <frame id="1137:125393" name="Frame 51" x="0" y="0" width="56" height="32">
+                    <frame id="1137:125394" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+                    <text id="1137:125548" name="۴۴۰" x="32.2939453125" y="0" width="30" height="32" />
+                  </frame>
+                  <text id="1137:125549" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+                </frame>
+              </frame>
+              <frame id="1137:125550" name="Frame 52" x="0" y="122" width="242" height="36">
+                <frame id="1137:125551" name="Frame 51" x="10" y="2" width="222" height="32">
+                  <instance id="1137:125552" name="chevron-left" x="56" y="8" width="16" height="16" />
+                  <text id="1137:125553" name="مشاهده جزئیات" x="76" y="0" width="90" height="32" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:125554" name="Frame 58" x="291.0888977050781" y="11" width="266" height="330">
+          <frame id="1137:125555" name="Frame 55" x="6" y="6" width="254" height="314">
+            <rounded-rectangle id="1137:125556" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:125557" name="Frame 54" x="6" y="156" width="242" height="158">
+              <frame id="1137:125558" name="Frame 42" x="0" y="0" width="242" height="32">
+                <frame id="1137:125559" name="Frame 42" x="0" y="2" width="92" height="28">
+                  <text id="1137:125560" name="در حال برگزاری" x="12" y="-2" width="68" height="32" />
+                </frame>
+                <text id="1137:125561" name="قرعه کشی غدیر" x="144" y="0" width="98" height="32" />
+              </frame>
+              <frame id="1137:125562" name="Frame 53" x="0" y="44" width="242" height="66">
+                <frame id="1137:125563" name="Frame 40" x="0" y="0" width="242" height="32">
+                  <text id="1137:125564" name="از ۲۴ تیر تا ۵ مرداد" x="0" y="0" width="106" height="32" />
+                  <text id="1137:125565" name="تاریخ:" x="209" y="0" width="33" height="32" />
+                </frame>
+                <frame id="1137:125566" name="Frame 47" x="0" y="34" width="242" height="32">
+                  <frame id="1137:125567" name="Frame 51" x="0" y="0" width="56" height="32">
+                    <frame id="1137:125568" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+                    <text id="1137:125722" name="۱۸۰" x="32.2939453125" y="0" width="24" height="32" />
+                  </frame>
+                  <text id="1137:125723" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+                </frame>
+              </frame>
+              <frame id="1137:125724" name="Frame 52" x="0" y="122" width="242" height="36">
+                <frame id="1137:125725" name="Frame 51" x="10" y="2" width="222" height="32">
+                  <instance id="1137:125726" name="chevron-left" x="56" y="8" width="16" height="16" />
+                  <text id="1137:125727" name="مشاهده جزئیات" x="76" y="0" width="90" height="32" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:125728" name="Frame 57" x="582.1777954101562" y="0" width="283.73333740234375" height="352">
+          <frame id="1137:125729" name="Frame 55" x="6.3999714851379395" y="6.400000095367432" width="270.9333190917969" height="338.1333312988281">
+            <rounded-rectangle id="1137:125730" name="Rectangle 16" x="0" y="0" width="270.9333190917969" height="153.60000610351562" />
+            <frame id="1137:125731" name="Frame 54" x="6.400008201599121" y="166.4001007080078" width="258.1333312988281" height="171.73333740234375">
+              <frame id="1137:125732" name="Frame 42" x="0" y="0" width="258.1333312988281" height="35">
+                <frame id="1137:125733" name="Frame 41" x="0" y="2.566666603088379" width="84.60000610351562" height="29.866666793823242">
+                  <text id="1137:125734" name="شروع نشده" x="12.80000114440918" y="-2.566666603088379" width="59" height="35" />
+                </frame>
+                <text id="1137:125735" name="قرعه کشی غدیر" x="153.13333129882812" y="0" width="105" height="35" />
+              </frame>
+              <frame id="1137:125736" name="Frame 53" x="0" y="47.80000305175781" width="258.1333312988281" height="72.13333129882812">
+                <frame id="1137:125737" name="Frame 40" x="0" y="0" width="258.1333312988281" height="35">
+                  <text id="1137:125738" name="از ۲۴ تیر تا ۵ مرداد" x="0" y="0" width="113" height="35" />
+                  <text id="1137:125739" name="تاریخ:" x="223.13333129882812" y="0" width="35" height="35" />
+                </frame>
+                <frame id="1137:125740" name="Frame 47" x="0" y="37.13333511352539" width="258.1333312988281" height="35">
+                  <frame id="1137:125741" name="Frame 51" x="0" y="1.5" width="56" height="32">
+                    <frame id="1137:125742" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+                    <text id="1137:125896" name="۳۶۰" x="32.2939453125" y="0" width="30" height="32" />
+                  </frame>
+                  <text id="1137:125897" name="سیتی کوین مورد نیاز:" x="133.13333129882812" y="0" width="125" height="35" />
+                </frame>
+              </frame>
+              <frame id="1137:125898" name="Frame 52" x="0" y="132.73333740234375" width="258.1333312988281" height="39">
+                <frame id="1137:125899" name="Frame 51" x="10" y="2" width="238.13333129882812" height="35">
+                  <instance id="1137:125900" name="chevron-left" x="60.39999771118164" y="8.966666221618652" width="17.066667556762695" height="17.066667556762695" />
+                  <text id="1137:125901" name="مشاهده جزئیات" x="81.73332977294922" y="0" width="96" height="35" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:125902" name="Frame 56" x="891" y="11" width="266" height="330">
+          <frame id="1137:125903" name="Frame 55" x="6" y="6" width="254" height="314">
+            <rounded-rectangle id="1137:125904" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:125905" name="Frame 54" x="6" y="156" width="242" height="158">
+              <frame id="1137:125906" name="Frame 42" x="0" y="0" width="242" height="32">
+                <frame id="1137:125907" name="Frame 41" x="0" y="2" width="76" height="28">
+                  <text id="1137:125908" name="پایان یافته" x="12" y="-2" width="52" height="32" />
+                </frame>
+                <text id="1137:125909" name="قرعه کشی غدیر" x="144" y="0" width="98" height="32" />
+              </frame>
+              <frame id="1137:125910" name="Frame 53" x="0" y="44" width="242" height="66">
+                <frame id="1137:125911" name="Frame 40" x="0" y="0" width="242" height="32">
+                  <text id="1137:125912" name="از ۲۴ تیر تا ۵ مرداد" x="0" y="0" width="106" height="32" />
+                  <text id="1137:125913" name="تاریخ:" x="209" y="0" width="33" height="32" />
+                </frame>
+                <frame id="1137:125914" name="Frame 47" x="0" y="34" width="242" height="32">
+                  <frame id="1137:125915" name="Frame 50" x="0" y="0" width="59.2939453125" height="32">
+                    <frame id="1137:125916" name="Group 48096478" x="0" y="1.5001602172851562" width="28.2939453125" height="28.999679565429688" />
+                    <text id="1137:126070" name="۲۴۰" x="32.2939453125" y="0" width="27" height="32" />
+                  </frame>
+                  <text id="1137:126071" name="سیتی کوین مورد نیاز:" x="125" y="0" width="117" height="32" />
+                </frame>
+              </frame>
+              <frame id="1137:126072" name="Frame 52" x="0" y="122" width="242" height="36">
+                <frame id="1137:126073" name="Frame 51" x="10" y="2" width="222" height="32">
+                  <instance id="1137:126074" name="chevron-left" x="56" y="8" width="16" height="16" />
+                  <text id="1137:126075" name="مشاهده جزئیات" x="76" y="0" width="90" height="32" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:126076" name="Frame 48096475" x="0" y="434" width="104" height="34.000003814697266">
+        <frame id="1137:126077" name="Frame 48096469" x="0" y="0.000004196293048153166" width="48" height="34">
+          <instance id="1137:126078" name="chevron-left" x="12" y="5" width="24" height="24" />
+        </frame>
+        <frame id="1137:126079" name="Frame 48096470" x="104" y="34.000003814697266" width="48.000002972374205" height="34.00000419629214">
+          <instance id="1137:126080" name="chevron-left" x="12" y="5" width="24.000002098146524" height="24.00000209814607" />
+        </frame>
+      </frame>
+    </frame>
+    <vector id="1137:126081" name="Rectangle 2029" x="1158" y="746" width="142" height="58" />
+    <frame id="1137:126082" name="Frame 48096473" x="-125" y="687" width="110" height="8">
+      <rounded-rectangle id="1137:126083" name="Rectangle 1879" x="0" y="0" width="8" height="8" />
+      <rounded-rectangle id="1137:126084" name="Rectangle 1878" x="16" y="0" width="8" height="8" />
+      <rounded-rectangle id="1137:126085" name="Rectangle 1877" x="32" y="0" width="8" height="8" />
+      <rounded-rectangle id="1137:126086" name="Rectangle 1876" x="48" y="0" width="8" height="8" />
+      <rounded-rectangle id="1137:126087" name="Rectangle 1875" x="64" y="0" width="46" height="8" />
+      <rounded-rectangle id="1137:126088" name="Rectangle 1880" x="84" y="0" width="26" height="8" />
+    </frame>
+    <vector id="1137:126089" name="۳۲" x="702" y="747" width="122" height="56" />
+    <instance id="1137:126090" name="Component 10" x="-1709" y="160" width="1702" height="512" />
+    <text id="1137:126091" name="تصاویر" x="-132" y="104" width="91" height="46" />
+    <instance id="1137:126092" name="Component 11" x="-1729" y="170" width="1702" height="512" />
+    <frame id="1137:126093" name="Frame 48096461" x="142" y="104" width="1157" height="46">
+      <frame id="1137:126094" name="Frame 48096460" x="0" y="10" width="133.26174926757812" height="26">
+        <instance id="1137:126095" name="arrow-left" x="0.2747515141963959" y="2.869140625" width="20.261752787815112" height="20.26174902591083" />
+        <text id="1137:126096" name="مشاهده بیشتر" x="28.26175308227539" y="0" width="105" height="26" />
+      </frame>
+      <text id="1137:126097" name="خبرها" x="1086" y="0" width="71" height="46" />
+    </frame>
+    <rounded-rectangle id="1137:126098" name="Rectangle 2039" x="141" y="154" width="1157" height="851" />
+    <frame id="1137:126099" name="Frame 48096534" x="124" y="154" width="1157" height="559">
+      <frame id="1137:126100" name="Frame 48096489" x="0" y="0" width="1157" height="270">
+        <frame id="1137:126101" name="Frame 48096465" x="0" y="10" width="266" height="250">
+          <frame id="1137:126102" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126103" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126104" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126105" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126106" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126107" name="Frame 48096464" x="289.90667724609375" y="10" width="266" height="250">
+          <frame id="1137:126108" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126109" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126110" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126111" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126112" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126113" name="Frame 48096463" x="579.8133544921875" y="0" width="287.2799987792969" height="270">
+          <frame id="1137:126114" name="Frame 55" x="6.40000057220459" y="6.40000057220459" width="274.32000732421875" height="233.1199951171875">
+            <rounded-rectangle id="1137:126115" name="Rectangle 16" x="0" y="0" width="274.32000732421875" height="155.52000427246094" />
+            <frame id="1137:126116" name="Frame 54" x="6.479973316192627" y="168.4800262451172" width="261.3599853515625" height="64.63999938964844">
+              <text id="1137:126117" name="لورم ایپسوم متن ساختگی" x="58.3599853515625" y="0" width="203" height="32" />
+              <text id="1137:126118" name="۵ دقیقه زمان مطالعه" x="0" y="40.63999938964844" width="261.3599853515625" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126119" name="Frame 48096462" x="891" y="10" width="266" height="250">
+          <frame id="1137:126120" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126121" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126122" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126123" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126124" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:126125" name="Frame 48096490" x="0" y="292" width="1157" height="250">
+        <frame id="1137:126126" name="Frame 48096462" x="0" y="0" width="266" height="250">
+          <frame id="1137:126127" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126128" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126129" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126130" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126131" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126132" name="Frame 48096465" x="297" y="0" width="266" height="250">
+          <frame id="1137:126133" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126134" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126135" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126136" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126137" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126138" name="Frame 48096464" x="594" y="0" width="266" height="250">
+          <frame id="1137:126139" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126140" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126141" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126142" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126143" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126144" name="Frame 48096466" x="891" y="0" width="266" height="250">
+          <frame id="1137:126145" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126146" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126147" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126148" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126149" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:126150" name="Frame 48096491" x="0" y="564" width="1157" height="250">
+        <frame id="1137:126151" name="Frame 48096462" x="0" y="0" width="266" height="250">
+          <frame id="1137:126152" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126153" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126154" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126155" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126156" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126157" name="Frame 48096465" x="297" y="0" width="266" height="250">
+          <frame id="1137:126158" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126159" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126160" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126161" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126162" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126163" name="Frame 48096464" x="594" y="0" width="266" height="250">
+          <frame id="1137:126164" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126165" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126166" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126167" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126168" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126169" name="Frame 48096466" x="891" y="0" width="266" height="250">
+          <frame id="1137:126170" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126171" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126172" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126173" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126174" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:126175" name="Frame 48096492" x="0" y="836" width="1157" height="250">
+        <frame id="1137:126176" name="Frame 48096462" x="0" y="0" width="266" height="250">
+          <frame id="1137:126177" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126178" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126179" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126180" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126181" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126182" name="Frame 48096465" x="297" y="0" width="266" height="250">
+          <frame id="1137:126183" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126184" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126185" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126186" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126187" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126188" name="Frame 48096464" x="594" y="0" width="266" height="250">
+          <frame id="1137:126189" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126190" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126191" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126192" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126193" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126194" name="Frame 48096466" x="891" y="0" width="266" height="250">
+          <frame id="1137:126195" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126196" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126197" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126198" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126199" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1137:126200" name="Frame 48096493" x="0" y="1108" width="1157" height="250">
+        <frame id="1137:126201" name="Frame 48096462" x="0" y="0" width="266" height="250">
+          <frame id="1137:126202" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126203" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126204" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126205" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126206" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126207" name="Frame 48096465" x="297" y="0" width="266" height="250">
+          <frame id="1137:126208" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126209" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126210" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126211" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126212" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126213" name="Frame 48096464" x="594" y="0" width="266" height="250">
+          <frame id="1137:126214" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126215" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126216" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126217" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126218" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1137:126219" name="Frame 48096466" x="891" y="0" width="266" height="250">
+          <frame id="1137:126220" name="Frame 55" x="6" y="6" width="254" height="220">
+            <rounded-rectangle id="1137:126221" name="Rectangle 16" x="0" y="0" width="254" height="144" />
+            <frame id="1137:126222" name="Frame 54" x="6" y="156" width="242" height="64">
+              <text id="1137:126223" name="لورم ایپسوم متن ساختگی" x="79" y="0" width="163" height="32" />
+              <text id="1137:126224" name="۵ دقیقه زمان مطالعه" x="0" y="40" width="242" height="24" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <rounded-rectangle id="1137:126225" name="Rectangle 2028" x="0" y="689" width="1440" height="151" />
+    <frame id="1137:126226" name="Group 48096494" x="524" y="742" width="775" height="66">
+      <frame id="1137:126227" name="Component 6" x="524" y="742" width="775" height="66">
+        <instance id="1137:126228" name="Component 5" x="0" y="4" width="105" height="58" />
+        <instance id="1137:126229" name="Component 4" x="123.75" y="0" width="143" height="66" />
+        <instance id="1137:126230" name="Component 3" x="285.5" y="4" width="121" height="58" />
+        <frame id="1137:126231" name="Component 6" x="425.25" y="4" width="175" height="58">
+          <frame id="1137:126232" name="tab" x="0" y="0" width="175" height="58">
+            <text id="1137:126233" name="text" x="52" y="18" width="103" height="23" />
+          </frame>
+          <frame id="1137:126234" name="illus" x="1" y="1" width="113" height="56">
+            <rounded-rectangle id="1137:126235" name="mask card" x="1" y="1" width="113" height="56" />
+            <rounded-rectangle id="1137:126236" name="28eea38f-9840-470e-873b-c83f321fa091 1" x="-10" y="10" width="71" height="71" />
+            <rounded-rectangle id="1137:126237" name="discount_ticket_no_background 1" x="27.568359375" y="44.068359375" width="77.86344712972641" height="77.86344712972641" />
+            <ellipse id="1137:126238" name="Ellipse 346" x="18" y="11" width="49" height="73" />
+          </frame>
+        </frame>
+        <instance id="1137:126239" name="12" x="619" y="4" width="156" height="58" />
+      </frame>
+      <vector id="1137:126240" name="000" x="887.558349609375" y="746" width="125.91532897949219" height="58" />
+    </frame>
+    <vector id="1137:126241" name="123" x="647" y="742" width="146" height="66" />
+    <vector id="1137:126242" name="۴۵۲" x="424" y="747" width="105" height="56" />
+  </frame>
+</frame>
+IMPORTANT: The design was too large to fit into context with get_design_context. Instead you have received a sparse metadata response, you MUST call get_design_context on the IDs of the sublayers to get the full code. Split up the calls to ensure the sublayers do not also exceed the context limit.
+IMPORTANT: This design contains prototype interactions. You MUST get the interaction data (triggers, actions, destinations, and transitions) to faithfully recreate this design. IMMEDIATELY call the `get_interaction_context` tool with the same node ID and file key.

@@ -1,0 +1,34 @@
+export default function Frame48096488() {
+  return (
+    <div className="content-stretch flex flex-col items-end relative size-full" data-node-id="1137:127848">
+      <div className="bg-[#e8e8ed0d] border border-[#ffffff1a] border-solid content-stretch flex h-[50px] items-center justify-center p-[4px] relative rounded-[296px] shrink-0 w-[451px]" data-node-id="1137:127849">
+        <div className="content-stretch flex flex-[1_0_0] h-full items-center min-w-px relative" data-node-id="1137:127850">
+          <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px px-[20px] py-[8px] relative rounded-[32px]" data-node-id="1137:127851">
+            <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[18px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:127852" style={{ fontFeatureSettings: '"ss16" 1' }}>
+              کمپین‌ها
+            </p>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px px-[20px] py-[8px] relative rounded-[32px]" data-node-id="1137:127853">
+            <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[18px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:127854" style={{ fontFeatureSettings: '"ss16" 1' }}>
+              مسابقات
+            </p>
+          </div>
+          <div className="bg-white content-stretch flex flex-[1_0_0] h-full items-center justify-center min-w-px px-[20px] py-[8px] relative rounded-[32px]" data-node-id="1137:127855">
+            <p className="[word-break:break-word] font-['DanaFaNum:Medium'] leading-[normal] not-italic relative shrink-0 text-[#2c201e] text-[18px] whitespace-nowrap" dir="auto" data-node-id="1137:127856" style={{ fontFeatureSettings: '"ss16" 1' }}>
+              قرعه کشی‌ها
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

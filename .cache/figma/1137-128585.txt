@@ -1,0 +1,118 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/2fac1a44-8547-4674-991d-cc68bffa7e74";
+const imgLogoCopy = `${assetPathPrefix}/cb38e8e51220ac90.svg`;
+const imgLogoCopy1 = `${assetPathPrefix}/f29eb929288ebac9.svg`;
+const imgImages2 = `${assetPathPrefix}/29923d97e7792477.png`;
+const imgImages1 = `${assetPathPrefix}/1d04fdb2fe1d20f5.png`;
+const imgArrowLeft = `${assetPathPrefix}/e9ecf27de3ff272d.svg`;
+
+function ApLogo({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[32px]"} data-node-id="559:30957" data-name="ap logo">
+      <div className="absolute inset-[12.49%_0.64%_7.87%_3.13%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-1px_-3.997px] mask-size-[32px_32px]" data-node-id="559:30959" style={{ maskImage: `url("${imgLogoCopy}")` }} data-name="Logo Copy">
+        <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLogoCopy1} />
+      </div>
+    </div>
+  );
+}
+
+export default function Frame48096583() {
+  return (
+    <div className="content-stretch flex flex-col gap-[12px] items-start relative size-full" data-node-id="1137:128585">
+      <div className="bg-[#d9d9d91a] content-stretch flex flex-col h-[60px] items-end p-[4px] relative rounded-[122px] shrink-0 w-full" data-node-id="1137:128586">
+        <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1137:128587">
+          <div className="content-stretch drop-shadow-[0px_2px_12.5px_#da223366] flex items-center pl-[4px] pr-[24px] py-[4px] relative rounded-[296px] shrink-0" data-node-id="1137:128588">
+            <div className="content-stretch flex gap-[12px] items-center relative shrink-0" data-node-id="1137:128589">
+              <div className="bg-[#da2233] content-stretch flex flex-col items-start p-[10px] relative rounded-[30px] shrink-0 w-[40.262px]" data-node-id="1137:128590">
+                <div className="flex items-center justify-center relative shrink-0 size-[20.262px]" data-node-id="1137:128591">
+                  <div className="flex-none rotate-[0.79deg]">
+                    <div className="relative size-[19.989px]" data-name="arrow-left">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrowLeft} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] font-['DanaFaNum:Bold'] leading-[normal] not-italic relative shrink-0 text-[#ff8d97] text-[16px] whitespace-nowrap" dir="auto" data-node-id="1137:128592" style={{ fontFeatureSettings: '"ss16" 1' }}>
+                تبدیل سیتی کوین به شارژ کیف پول
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1137:128593">
+            <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[32px] not-italic relative shrink-0 text-[18px] text-right text-white whitespace-nowrap" dir="auto" data-node-id="1137:128594">
+              اپلیکیشن آسان پرداخت
+            </p>
+            <div className="bg-[#00000066] content-stretch flex items-center justify-center p-[10px] relative rounded-[32px] shrink-0 size-[52px]" data-node-id="1137:128595">
+              <ApLogo className="relative shrink-0 size-[32px]" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#d9d9d91a] content-stretch flex flex-col h-[60px] items-end p-[4px] relative rounded-[122px] shrink-0 w-full" data-node-id="1137:128597">
+        <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1137:128598">
+          <div className="content-stretch drop-shadow-[0px_2px_12.5px_#da223366] flex items-center pl-[4px] pr-[24px] py-[4px] relative rounded-[296px] shrink-0" data-node-id="1137:128599">
+            <div className="content-stretch flex gap-[12px] items-center relative shrink-0" data-node-id="1137:128600">
+              <div className="bg-[#da2233] content-stretch flex flex-col items-start p-[10px] relative rounded-[30px] shrink-0 w-[40.262px]" data-node-id="1137:128601">
+                <div className="flex items-center justify-center relative shrink-0 size-[20.262px]" data-node-id="1137:128602">
+                  <div className="flex-none rotate-[0.79deg]">
+                    <div className="relative size-[19.989px]" data-name="arrow-left">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrowLeft} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] font-['DanaFaNum:Bold'] leading-[normal] not-italic relative shrink-0 text-[#ff8d97] text-[16px] whitespace-nowrap" dir="auto" data-node-id="1137:128603" style={{ fontFeatureSettings: '"ss16" 1' }}>
+                تبدیل سیتی کوین به شارژ کیف پول
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[11px] items-center relative shrink-0" data-node-id="1137:128604">
+            <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[32px] not-italic relative shrink-0 text-[18px] text-right text-white whitespace-nowrap" dir="auto" data-node-id="1137:128605">
+              اپلیکیشن اسمارتیز
+            </p>
+            <div className="bg-white content-stretch flex items-center justify-center p-[10px] relative rounded-[32px] shrink-0 size-[52px]" data-node-id="1137:128606">
+              <div className="relative shrink-0 size-[32px]" data-node-id="1137:128607" data-name="images 2">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImages2} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#d9d9d91a] content-stretch flex flex-col h-[60px] items-end p-[4px] relative rounded-[122px] shrink-0 w-full" data-node-id="1137:128608">
+        <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1137:128609">
+          <div className="content-stretch drop-shadow-[0px_2px_12.5px_#da223366] flex items-center pl-[4px] pr-[24px] py-[4px] relative rounded-[296px] shrink-0" data-node-id="1137:128610">
+            <div className="content-stretch flex gap-[12px] items-center relative shrink-0" data-node-id="1137:128611">
+              <div className="bg-[#da2233] content-stretch flex flex-col items-start p-[10px] relative rounded-[30px] shrink-0 w-[40.262px]" data-node-id="1137:128612">
+                <div className="flex items-center justify-center relative shrink-0 size-[20.262px]" data-node-id="1137:128613">
+                  <div className="flex-none rotate-[0.79deg]">
+                    <div className="relative size-[19.989px]" data-name="arrow-left">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrowLeft} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] font-['DanaFaNum:Bold'] leading-[normal] not-italic relative shrink-0 text-[#ff8d97] text-[16px] whitespace-nowrap" dir="auto" data-node-id="1137:128614" style={{ fontFeatureSettings: '"ss16" 1' }}>
+                تبدیل سیتی کوین به شارژ کیف پول
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[11px] items-center relative shrink-0" data-node-id="1137:128615">
+            <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[32px] not-italic relative shrink-0 text-[18px] text-right text-white whitespace-nowrap" dir="auto" data-node-id="1137:128616">
+              اپلیکیشن دیجی شهر
+            </p>
+            <div className="relative rounded-[66.5px] shrink-0 size-[51px]" data-node-id="1137:128617" data-name="images 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[66.5px] size-full" src={imgImages1} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

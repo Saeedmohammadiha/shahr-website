@@ -1,0 +1,23 @@
+export default function Frame48096457() {
+  return (
+    <div className="content-stretch flex flex-col items-end relative size-full" data-node-id="1137:99834">
+      <div className="[word-break:break-word] content-stretch flex flex-col gap-[24px] items-end not-italic relative shrink-0 text-right text-white w-full" data-node-id="1137:99835">
+        <p className="font-['DanaFaNum:Bold'] leading-[normal] relative shrink-0 text-[24px] whitespace-nowrap" dir="auto" data-node-id="1137:99836">
+          با فعالیت‌های بانکی و غیربانکی، سیتی کوین جمع کن!
+        </p>
+        <p className="font-['DanaFaNum:Regular'] leading-[32px] min-w-full relative shrink-0 text-[18px] w-[min-content]" dir="auto" data-node-id="1137:99837">
+          اعضای محترم باشگاه می‌توانند با انجام فعالیت‌های بانکی و غیربانکی، با استفاده از کارت‌ها و حساب‌های بانک شهر یا کارت‌های عضو شتاب که در پروفایل کاربری خود معرفی کرده‌اند، سیتی‌کوین کسب نموده و از مزایای ارزشمند باشگاه بهره‌مند شوند. «سیتی‌کوین» مربوط به هر یک از خدمات بانکی به شرح جدول زیر است:
+        </p>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

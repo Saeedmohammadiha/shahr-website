@@ -1,0 +1,76 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/c882a803-c4d8-45ac-b09a-c925f7ce2945";
+const imgCross = `${assetPathPrefix}/be8c1a05c1174f9a.svg`;
+const imgVector = `${assetPathPrefix}/7429240fb515096a.svg`;
+const imgVector1 = `${assetPathPrefix}/6591a8a10b521e3f.svg`;
+const imgVector2 = `${assetPathPrefix}/cf2741cb4737d27b.svg`;
+const imgBale = `${assetPathPrefix}/0d6ff134f887fd85.svg`;
+const imgRubika = `${assetPathPrefix}/8b117098e7d81462.svg`;
+
+export default function Component22() {
+  return (
+    <div className="content-stretch flex flex-col gap-[14px] items-end relative size-full" data-node-id="1137:101503" data-name="Component 22">
+      <div className="backdrop-blur-[5px] bg-[#ffffffe3] border border-solid border-white content-stretch flex h-[48px] items-center justify-center p-[8px] relative rounded-[32px] shrink-0" data-node-id="1137:101504">
+        <div className="relative shrink-0 size-[38px]" data-node-id="1137:101505" data-name="cross">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCross} />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col gap-[12px] items-end justify-center relative shrink-0 w-full" data-node-id="1137:101506">
+        <div className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex gap-[10px] h-[48px] items-center justify-center px-[16px] py-[8px] relative rounded-[32px] shrink-0 w-full" data-node-id="1137:101507">
+          <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="1137:101508">
+            اینستاگرام
+          </p>
+          <div className="relative shrink-0 size-[20px]" data-node-id="1137:101509" data-name="Vector">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+          </div>
+        </div>
+        <div className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex gap-[10px] h-[48px] items-center justify-center px-[16px] py-[8px] relative rounded-[32px] shrink-0" data-node-id="1137:101510">
+          <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="1137:101511">
+            تلگرام
+          </p>
+          <div className="h-[16px] relative shrink-0 w-[20px]" data-node-id="1137:101512" data-name="Vector">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
+          </div>
+        </div>
+        <div className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex gap-[10px] h-[48px] items-center justify-center px-[16px] py-[8px] relative rounded-[32px] shrink-0 w-full" data-node-id="1137:101513">
+          <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="1137:101514">
+            واتس اپ
+          </p>
+          <div className="relative shrink-0 size-[20px]" data-node-id="1137:101515" data-name="Vector">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector2} />
+          </div>
+        </div>
+        <div className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex gap-[10px] h-[48px] items-center justify-center px-[16px] py-[8px] relative rounded-[32px] shrink-0" data-node-id="1137:101516">
+          <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="1137:101517">
+            بله
+          </p>
+          <div className="relative shrink-0 size-[20px]" data-node-id="1137:101518" data-name="bale">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgBale} />
+          </div>
+        </div>
+        <div className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex gap-[10px] h-[48px] items-center justify-center px-[16px] py-[8px] relative rounded-[32px] shrink-0" data-node-id="1137:101520">
+          <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[14px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="1137:101521">
+            روبیکا
+          </p>
+          <div className="relative shrink-0 size-[22px]" data-node-id="1137:101522" data-name="rubika">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRubika} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## cross
+**Node ID:** 297:2573
+
+cancel, remove
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

@@ -1,0 +1,183 @@
+<frame id="1137:101578" name="Frame 48096527" x="0" y="163" width="1157.3671875" height="515">
+  <text id="1137:101579" name="خدمات بانکی" x="0" y="0" width="1157.3671875" height="34" />
+  <frame id="1137:101580" name="Group 48096491" x="0" y="59" width="1157.3671875" height="456">
+    <frame id="1137:101581" name="Frame 48096515" x="0" y="103" width="1157.3671875" height="412">
+      <frame id="1137:101582" name="Frame 48096513" x="0" y="0" width="1157.3671875" height="34">
+        <frame id="1137:101583" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:101584" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:101585" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:101739" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:101740" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:101741" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:101742" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:101743" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:101744" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:101745" name="1" x="19.5" y="5" width="6" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:101746" name="Frame 48096514" x="0" y="42" width="1157.3671875" height="34">
+        <frame id="1137:101747" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:101748" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:101749" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:101903" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:101904" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:101905" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:101906" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:101907" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:101908" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:101909" name="۲" x="17.5" y="5" width="10" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:101910" name="Frame 48096515" x="0" y="84" width="1157.3671875" height="34">
+        <frame id="1137:101911" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:101912" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:101913" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:102067" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:102068" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:102069" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:102070" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:102071" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:102072" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:102073" name="۳" x="16.5" y="5" width="12" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:102074" name="Frame 48096516" x="0" y="126" width="1157.3671875" height="34">
+        <frame id="1137:102075" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:102076" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:102077" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:102231" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:102232" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:102233" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:102234" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:102235" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:102236" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:102237" name="۴" x="16.5" y="5" width="12" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:102238" name="Frame 48096517" x="0" y="168" width="1157.3671875" height="34">
+        <frame id="1137:102239" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:102240" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:102241" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:102395" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:102396" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:102397" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:102398" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:102399" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:102400" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:102401" name="۵" x="16.5" y="5" width="12" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:102402" name="Frame 48096518" x="0" y="210" width="1157.3671875" height="34">
+        <frame id="1137:102403" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:102404" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:102405" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:102559" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:102560" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:102561" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:102562" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:102563" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:102564" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:102565" name="۶" x="17.5" y="5" width="10" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:102566" name="Frame 48096519" x="0" y="252" width="1157.3671875" height="34">
+        <frame id="1137:102567" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:102568" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:102569" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:102723" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:102724" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:102725" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:102726" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:102727" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:102728" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:102729" name="۷" x="16.5" y="5" width="12" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:102730" name="Frame 48096520" x="0" y="294" width="1157.3671875" height="34">
+        <frame id="1137:102731" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:102732" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:102733" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:102887" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:102888" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:102889" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:102890" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:102891" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:102892" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:102893" name="۸" x="16.5" y="5" width="12" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:102894" name="Frame 48096524" x="0" y="336" width="1157.3671875" height="34">
+        <frame id="1137:102895" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:102896" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:102897" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:103051" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:103052" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:103053" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:103054" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:103055" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:103056" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:103057" name="۹" x="18" y="5" width="9" height="24" />
+        </frame>
+      </frame>
+      <frame id="1137:103058" name="Frame 48096525" x="0" y="378" width="1157.3671875" height="34">
+        <frame id="1137:103059" name="Frame 48096512" x="0" y="0" width="75.3671875" height="34">
+          <frame id="1137:103060" name="Frame 50" x="4" y="1" width="51.3671875" height="32">
+            <frame id="1137:103061" name="Group 48096478" x="0" y="3.000080108642578" width="25.3671875" height="25.999839782714844" />
+            <text id="1137:103215" name="۱۰۰" x="29.3671875" y="0" width="22" height="32" />
+          </frame>
+        </frame>
+        <frame id="1137:103216" name="Frame 48096511" x="87.3671875" y="0" width="235" height="34">
+          <text id="1137:103217" name="هر افتتاح حساب حضوری ۱۰۰ سیتی کوین" x="20" y="3" width="195" height="28" />
+        </frame>
+        <frame id="1137:103218" name="Frame 48096509" x="334.3671875" y="0" width="767" height="34">
+          <text id="1137:103219" name="سیتی‌کوین‌ها فقط امتیاز نیستند، راهی برای دسترسی به تخفیف‌های ویژه، جوایز متنوع و تجربه‌های جذاب‌اند." x="238" y="2" width="509" height="30" />
+        </frame>
+        <frame id="1137:103220" name="Frame 48096510" x="1113.3671875" y="0" width="44" height="34">
+          <text id="1137:103221" name="۱۰" x="15.5" y="5" width="14" height="24" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="1137:103222" name="Group 48096490" x="15" y="59" width="1066.3671875" height="28">
+      <text id="1137:103223" name="عنوان فعالیت" x="1007.3671875" y="59" width="74" height="28" />
+      <text id="1137:103224" name="نحوه محاسبه سیتی کوین" x="183" y="59" width="139" height="28" />
+      <text id="1137:103225" name="سقف ماهیانه" x="15" y="59" width="75" height="28" />
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: The design was too large to fit into context with get_design_context. Instead you have received a sparse metadata response, you MUST call get_design_context on the IDs of the sublayers to get the full code. Split up the calls to ensure the sublayers do not also exceed the context limit.

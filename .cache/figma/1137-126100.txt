@@ -1,0 +1,81 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/4feeaae1-ca78-4331-9911-2e7f1e97ca0e";
+const imgRectangle16 = `${assetPathPrefix}/89ad714e36ad105a.png`;
+const imgRectangle17 = `${assetPathPrefix}/ef11636815511e77.png`;
+const imgRectangle18 = `${assetPathPrefix}/1fb6848475d8dd99.png`;
+const imgRectangle19 = `${assetPathPrefix}/b1dab58112ebc0cd.png`;
+
+export default function Frame48096489() {
+  return (
+    <div className="content-stretch flex items-center justify-between relative size-full" data-node-id="1137:126100">
+      <div className="bg-[#2e2e2e] content-stretch flex h-[250px] items-start p-[6px] relative rounded-[24px] shrink-0 w-[266px]" data-node-id="1137:126101">
+        <div className="content-stretch flex flex-col gap-[12px] items-center relative shrink-0 w-[254px]" data-node-id="1137:126102">
+          <div className="h-[144px] relative rounded-[20px] shrink-0 w-full" data-node-id="1137:126103">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgRectangle16} />
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-end not-italic relative shrink-0 text-right w-[242px]" data-node-id="1137:126104">
+            <p className="font-['DanaFaNum:Medium'] leading-[32px] relative shrink-0 text-[16px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:126105">
+              لورم ایپسوم متن ساختگی
+            </p>
+            <p className="font-['DanaFaNum:Regular'] leading-[24px] min-w-full relative shrink-0 text-[#c2c2c2] text-[14px] w-[min-content]" dir="auto" data-node-id="1137:126106">
+              ۵ دقیقه زمان مطالعه
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#2e2e2e] content-stretch flex h-[250px] items-start p-[6px] relative rounded-[24px] shrink-0 w-[266px]" data-node-id="1137:126107">
+        <div className="content-stretch flex flex-col gap-[12px] items-center relative shrink-0 w-[254px]" data-node-id="1137:126108">
+          <div className="h-[144px] relative rounded-[20px] shrink-0 w-full" data-node-id="1137:126109">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgRectangle17} />
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-end not-italic relative shrink-0 text-right w-[242px]" data-node-id="1137:126110">
+            <p className="font-['DanaFaNum:Medium'] leading-[32px] relative shrink-0 text-[16px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:126111">
+              لورم ایپسوم متن ساختگی
+            </p>
+            <p className="font-['DanaFaNum:Regular'] leading-[24px] min-w-full relative shrink-0 text-[#c2c2c2] text-[14px] w-[min-content]" dir="auto" data-node-id="1137:126112">
+              ۵ دقیقه زمان مطالعه
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#434343] border-[#5d5d5d] border-[1.067px] border-solid content-stretch drop-shadow-[0px_4.267px_10px_#00000014] flex h-[270px] items-start p-[6.4px] relative rounded-[32px] shrink-0 w-[287.28px]" data-node-id="1137:126113">
+        <div className="content-stretch flex flex-col gap-[12.96px] items-center relative shrink-0 w-[274.32px]" data-node-id="1137:126114">
+          <div className="h-[155.52px] relative rounded-[21.6px] shrink-0 w-full" data-node-id="1137:126115">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[21.6px] size-full" src={imgRectangle18} />
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8.64px] items-end not-italic relative shrink-0 text-right w-[261.36px]" data-node-id="1137:126116">
+            <p className="font-['DanaFaNum:Medium'] leading-[32px] relative shrink-0 text-[20px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:126117">
+              لورم ایپسوم متن ساختگی
+            </p>
+            <p className="font-['DanaFaNum:Regular'] leading-[24px] min-w-full relative shrink-0 text-[#c2c2c2] text-[14px] w-[min-content]" dir="auto" data-node-id="1137:126118">
+              ۵ دقیقه زمان مطالعه
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#2e2e2e] content-stretch flex h-[250px] items-start p-[6px] relative rounded-[24px] shrink-0 w-[266px]" data-node-id="1137:126119">
+        <div className="content-stretch flex flex-col gap-[12px] items-center relative shrink-0 w-[254px]" data-node-id="1137:126120">
+          <div className="h-[144px] relative rounded-[20px] shrink-0 w-full" data-node-id="1137:126121">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgRectangle19} />
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-end not-italic relative shrink-0 text-right w-[242px]" data-node-id="1137:126122">
+            <p className="font-['DanaFaNum:Medium'] leading-[32px] relative shrink-0 text-[16px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:126123">
+              لورم ایپسوم متن ساختگی
+            </p>
+            <p className="font-['DanaFaNum:Regular'] leading-[24px] min-w-full relative shrink-0 text-[#c2c2c2] text-[14px] w-[min-content]" dir="auto" data-node-id="1137:126124">
+              ۵ دقیقه زمان مطالعه
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.

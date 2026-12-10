@@ -1,0 +1,169 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/e7adea8a-f38a-46f1-8519-683afe262f32";
+const imgScreenshot14050510At1844081 = `${assetPathPrefix}/f00dc27aa1d69c6c.png`;
+const img1A26779F9D2E48Ee97Bb58241Dff76323 = `${assetPathPrefix}/9b01af423599f4ea.png`;
+const imgC6915877E7Ed480D8337E51C744D6F731 = `${assetPathPrefix}/6649b58dcec860de.png`;
+const imgFrame48096453 = `${assetPathPrefix}/e06963fab17c2aba.svg`;
+const imgOsTopBar = `${assetPathPrefix}/e6c58121a0010dcb.svg`;
+const imgSparkleBg = `${assetPathPrefix}/6a60b17e6f534f83.svg`;
+const imgGlow = `${assetPathPrefix}/abf95a0c4e4703b7.svg`;
+const img1A26779F9D2E48Ee97Bb58241Dff76321 = `${assetPathPrefix}/d8197d4c73fa1316.svg`;
+const img1A26779F9D2E48Ee97Bb58241Dff76322 = `${assetPathPrefix}/f90170e0df98d7e2.svg`;
+const imgArrowLeft = `${assetPathPrefix}/7d2e1e8c00328401.svg`;
+const imgHeadphones = `${assetPathPrefix}/f6118f0f117769ba.svg`;
+const imgRectangle2026 = `${assetPathPrefix}/4a59381c07b28711.svg`;
+
+type Component22Props = {
+  className?: string;
+  property1?: "1";
+};
+
+function Component22({ className, property1 = "1" }: Component22Props) {
+  return (
+    <button className={className || "backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex h-[48px] items-center justify-center px-[24px] py-[12px] relative rounded-[32px]"} data-node-id="297:2634">
+      <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="290:2570">
+        پیوندها
+      </p>
+    </button>
+  );
+}
+
+export default function Group48096545() {
+  return (
+    <div className="contents relative size-full" data-node-id="1137:126304">
+      <div className="absolute bg-[#222020] content-stretch flex flex-col items-start left-0 min-h-[844px] overflow-clip top-0 w-[390px]" data-node-id="1137:126305" data-name="shahr-club-mobile-home">
+        <div className="absolute contents left-0 top-[-3px]" data-node-id="1137:126306" data-name="background texture">
+          <div className="absolute h-[255.237px] left-0 mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-size-[390px_245px] rounded-[39.827px] top-[-3px] w-[249.754px]" data-node-id="1137:126308" style={{ maskImage: `url("${imgFrame48096453}")` }}>
+            <div className="absolute h-[574px] left-0 top-0 w-[1442px]" data-node-id="1137:126309" style={{ backgroundImage: "linear-gradient(180.69870523410196deg, rgb(223, 43, 10) 50.932%, rgb(31, 31, 31) 99.453%)" }} />
+            <div className="absolute contents left-0 top-0" data-node-id="1137:126310">
+              <div className="absolute h-[499.931px] left-0 opacity-50 top-0 w-[480px]" data-node-id="1137:126311" data-name="Screenshot 1405-05-10 at 18.44.08 1">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot14050510At1844081} />
+              </div>
+              <div className="absolute h-[499.931px] left-[480px] opacity-50 top-0 w-[480px]" data-node-id="1137:126312" data-name="Screenshot 1405-05-10 at 18.44.08 2">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot14050510At1844081} />
+              </div>
+              <div className="absolute h-[499.931px] left-[960px] opacity-50 top-0 w-[480px]" data-node-id="1137:126313" data-name="Screenshot 1405-05-10 at 18.44.08 3">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot14050510At1844081} />
+              </div>
+            </div>
+            <div className="absolute bg-[#df2b0a] h-[690px] left-0 opacity-30 top-0 w-[1442px]" data-node-id="1137:126314" />
+          </div>
+        </div>
+        <div className="absolute contents left-0 top-[-3px]" data-node-id="1137:126315" data-name="background texture" />
+        <div className="h-[24px] relative shrink-0 w-[390px]" data-node-id="1137:126317" data-name="OS TopBar">
+          <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgOsTopBar} />
+        </div>
+        <div className="bg-[#22202080] content-stretch flex flex-col items-start pb-[40px] pt-[20px] px-[20px] relative shrink-0 w-full" data-node-id="1137:126318" data-name="TopHeroSection">
+          <div className="absolute h-[10px] left-0 right-0 top-[44px]" data-node-id="1137:126319" data-name="SparkleBg">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSparkleBg} />
+          </div>
+          <div className="content-stretch flex flex-col gap-[16px] h-[420px] items-center justify-center relative shrink-0 w-full" data-node-id="1137:126321" data-name="HeroIllustration">
+            <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[200px] left-1/2 top-1/2 w-[240px]" data-node-id="1137:126322" data-name="Glow">
+              <div className="absolute inset-[-20%_-16.67%]">
+                <img alt="" className="block max-w-none size-full" src={imgGlow} />
+              </div>
+            </div>
+            <div className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0" data-node-id="1137:126323" data-name="Mask group">
+              <div className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-[-8.9px] mt-0 place-items-start relative row-1" data-node-id="1137:126325" data-name="Mask group">
+                <div className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-0 mt-0 place-items-start relative row-1" data-node-id="1137:126326" data-name="Mask group">
+                  <div className="col-1 h-[283.329px] mask-position-[8.897px_-13.547px,_0px_-13.547px] mask-size-[414px_296.762px,_424.731px_296.877px] ml-0 mt-[13.55px] relative row-1 w-[417.449px]" data-node-id="1137:126331" style={{ maskImage: `url("${img1A26779F9D2E48Ee97Bb58241Dff76321}"), url("${img1A26779F9D2E48Ee97Bb58241Dff76322}")` }} data-name="1a26779f-9d2e-48ee-97bb-58241dff7632 1">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img1A26779F9D2E48Ee97Bb58241Dff76323} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-end not-italic px-[20px] relative shrink-0 text-center text-white w-full" data-node-id="1137:126332" data-name="TextContent">
+            <p className="font-['DanaFaNum:Bold'] leading-[36px] relative shrink-0 text-[24px] w-full" dir="auto" data-node-id="1137:126333">
+              هر سیتی کوین، یک قدم تا جایزه!
+            </p>
+            <p className="font-['DanaFaNum:Regular'] leading-[24px] relative shrink-0 text-[14px] w-full" dir="auto" data-node-id="1137:126334">
+              با فعالیت‌های بانکی و همراهی با باشگاه مشتریان بانک شهر، سیتی کوین جمع کنید و آن را برای جوایز، تخفیف‌ها، قرعه‌کشی‌ها و فرصت‌های ویژه به کار بگیرید.
+            </p>
+          </div>
+        </div>
+        <div className="absolute content-stretch flex flex-col items-center left-0 px-[20px] py-[16px] top-[633px] w-[390px]" data-node-id="1137:126335" data-name="CTAContainer">
+          <div className="bg-[#da2233] content-stretch drop-shadow-[0px_4px_8px_#da223366] flex gap-[12px] h-[48px] items-center justify-center pl-[16px] pr-[24px] py-[12px] relative rounded-[100px] shrink-0 w-[218px]" data-node-id="1137:126336" data-name="CTA_Button">
+            <div className="bg-white content-stretch flex items-start p-[8px] relative rounded-[100px] shrink-0" data-node-id="1137:126337" data-name="IconWrapper">
+              <div className="relative shrink-0 size-[16px]" data-node-id="1137:126338" data-name="arrow-left">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrowLeft} />
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-['DanaFaNum:Bold'] leading-[normal] not-italic relative shrink-0 text-[16px] text-right text-white w-[156px]" dir="auto" data-node-id="1137:126339">
+              ورود به باشگاه مشتریان
+            </p>
+          </div>
+        </div>
+        <div className="-translate-x-1/2 absolute content-stretch flex items-center justify-between left-1/2 top-[36px] w-[358px]" data-node-id="1137:126340">
+          <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="1137:126341">
+            <div className="bg-[#da2233] content-stretch drop-shadow-[0px_2px_12.5px_#da223366] flex h-[48.262px] items-center justify-center px-[24px] py-[4px] relative rounded-[296px] shrink-0" data-node-id="1137:126342">
+              <p className="[word-break:break-word] font-['DanaFaNum:Bold'] leading-[normal] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:126343" style={{ fontFeatureSettings: '"ss16" 1' }}>
+                ورود
+              </p>
+            </div>
+            <Component22 className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch cursor-pointer flex h-[48px] items-center justify-center px-[24px] py-[12px] relative rounded-[32px] shrink-0" />
+            <div className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex h-[48px] items-center justify-center p-[12px] relative rounded-[32px] shrink-0" data-node-id="1137:126345" data-name="Component 23">
+              <div className="relative shrink-0 size-[24px]" data-node-id="1137:126346" data-name="headphones">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeadphones} />
+              </div>
+            </div>
+          </div>
+          <div className="bg-[#ffffff26] border border-solid border-white content-stretch flex items-center justify-center p-[6px] relative rounded-[30px] shrink-0 size-[42px]" data-node-id="1137:126347">
+            <div className="content-stretch flex flex-col items-center relative shrink-0 w-[25.919px]" data-node-id="1137:126348">
+              <div className="relative shadow-[0px_0px_8px_0px_#00000040] shrink-0 size-[34px]" data-node-id="1137:126349" data-name="c6915877-e7ed-480d-8337-e51c744d6f73 1">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgC6915877E7Ed480D8337E51C744D6F731} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="absolute contents left-0 top-0" data-node-id="1137:126350">
+        <div className="absolute bottom-0 h-[105.731px] left-0 overflow-clip w-[390px]" data-node-id="1137:126351" data-name="Component 21">
+          <div className="absolute backdrop-blur-[5px] bg-gradient-to-t from-[#222020] from-[60.265%] h-[102px] left-0 to-[#27201e00] top-0 w-[390px]" data-node-id="I1137:126351;290:2127" />
+          <div className="absolute content-stretch flex gap-[12px] items-center justify-end right-[20px] top-[30px] w-[370px]" data-node-id="I1137:126351;290:2140">
+            <div className="backdrop-blur-[5px] bg-[#222222b3] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0" data-node-id="I1137:126351;290:2141" data-name="Component 16">
+              <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:126351;290:2141;290:2058">
+                سایر
+              </p>
+            </div>
+            <div className="backdrop-blur-[5px] bg-[#222222b3] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0" data-node-id="I1137:126351;290:2151" data-name="Component 19">
+              <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:126351;290:2151;290:2058">
+                خبرها
+              </p>
+            </div>
+            <div className="backdrop-blur-[5px] bg-[#ffffff0d] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0" data-node-id="I1137:126351;290:2154" data-name="Component 20">
+              <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:126351;290:2154;290:2058">
+                تصاویر
+              </p>
+            </div>
+            <div className="backdrop-blur-[5px] bg-[#ffffff0d] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0" data-node-id="I1137:126351;290:2143" data-name="Component 17">
+              <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:126351;290:2143;290:2058">
+                خرج سیتی کوین
+              </p>
+            </div>
+            <div className="backdrop-blur-[5px] content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[40px] shrink-0" data-node-id="I1137:126351;290:2144" style={{ backgroundImage: "linear-gradient(194.78406514585515deg, rgb(235, 29, 48) 0%, rgb(90, 9, 17) 97.929%)" }} data-name="Component 15">
+              <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:126351;290:2144;290:2065">
+                کسب سیتی کوین
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[46px] left-0 top-0 w-[74px]" data-node-id="1137:126352">
+          <div className="absolute inset-[-2.17%_-1.35%]">
+            <img alt="" className="block max-w-none size-full" src={imgRectangle2026} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: DarkTextColor/T1: #FFFFFF.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+IMPORTANT: This design contains prototype interactions. You MUST get the interaction data (triggers, actions, destinations, and transitions) to faithfully recreate this design. IMMEDIATELY call the `get_interaction_context` tool with the same node ID and file key.

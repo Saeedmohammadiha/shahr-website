@@ -1,0 +1,239 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/4baeda4e-c40d-4f78-a59e-ca3a937f5239";
+const imgBankShahrLogo = `${assetPathPrefix}/6649b58dcec860de.png`;
+const imgPhoto = `${assetPathPrefix}/4bc75ed0e9f27c23.png`;
+const imgPhoto1 = `${assetPathPrefix}/2c97e5caafc530d8.png`;
+const imgPhoto2 = `${assetPathPrefix}/ca69abce2eff9a4c.png`;
+const imgPhoto3 = `${assetPathPrefix}/779571d82999ccf4.png`;
+const imgPhoto4 = `${assetPathPrefix}/9e55f3a109632ddb.png`;
+const imgPhoto5 = `${assetPathPrefix}/85f9bf591d912222.png`;
+const imgClose = `${assetPathPrefix}/7d852fbdc394add3.svg`;
+const imgCalendar = `${assetPathPrefix}/369e65f55ab5f572.svg`;
+const imgArrow = `${assetPathPrefix}/6cd4ec18ff2501ab.svg`;
+const imgArrow1 = `${assetPathPrefix}/0d76236ec5bb52b4.svg`;
+
+type Component22Props = {
+  className?: string;
+  property1?: "1";
+};
+
+function Component22({ className, property1 = "1" }: Component22Props) {
+  return (
+    <button className={className || "backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch flex h-[48px] items-center justify-center px-[24px] py-[12px] relative rounded-[32px]"} data-node-id="297:2634">
+      <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="290:2570">
+        پیوندها
+      </p>
+    </button>
+  );
+}
+
+export default function Component() {
+  return (
+    <div className="bg-[#1f1f1f] content-stretch flex flex-col items-start relative size-full" data-node-id="1137:136687" data-name="گالری تصاویر — موبایل">
+      <div className="absolute bg-gradient-to-b content-stretch flex flex-col from-[#5c170d] gap-[24px] h-[844px] items-start left-0 overflow-clip px-[16px] py-[20px] to-[#1f1f1f] to-[65%] top-0 w-[390px]" data-node-id="1137:136688" data-name="Gallery page">
+        <div className="content-stretch flex items-center justify-between overflow-clip relative shrink-0 w-full" data-node-id="1137:136689" data-name="Navigation header">
+          <div className="content-stretch flex gap-[8px] items-center overflow-clip relative shrink-0" data-node-id="1137:136690" data-name="Account actions">
+            <div className="bg-[#da2233] content-stretch flex h-[44px] items-center overflow-clip px-[20px] relative rounded-[30px] shrink-0" data-node-id="1137:136691" data-name="Sign in">
+              <p className="[word-break:break-word] font-['Inter:Bold'] font-bold leading-[normal] not-italic relative shrink-0 text-[16px] text-white whitespace-nowrap" dir="auto" data-node-id="1137:136692">
+                ورود
+              </p>
+            </div>
+            <Component22 className="backdrop-blur-[5px] bg-[#50505080] border border-solid border-white content-stretch cursor-pointer flex h-[48px] items-center justify-center px-[24px] py-[12px] relative rounded-[32px] shrink-0" />
+          </div>
+          <div className="bg-[#ffffff26] border border-solid border-white content-stretch flex items-center justify-center overflow-clip relative rounded-[30px] shrink-0 size-[42px]" data-node-id="1137:136694" data-name="Brand">
+            <div className="relative shrink-0 size-[34px]" data-node-id="1137:136695" data-name="Bank Shahr logo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgBankShahrLogo} />
+            </div>
+          </div>
+        </div>
+        <p className="[word-break:break-word] font-['Inter:Bold'] font-bold leading-[normal] not-italic relative shrink-0 text-[28px] text-right text-white w-full" dir="auto" data-node-id="1137:136696">
+          تصاویر
+        </p>
+        <div className="content-start flex flex-wrap gap-[12px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1137:136697" data-name="Photo gallery">
+          <div className="content-stretch flex flex-col h-[174px] items-start overflow-clip relative rounded-[8px] shrink-0 w-[173px]" data-node-id="1137:136698" data-name="Gallery photo">
+            <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="1137:136699" data-name="Photo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto} />
+            </div>
+            <div className="absolute bg-[#00000080] bottom-0 content-stretch flex items-start left-0 overflow-clip p-[8px] w-[173px]" data-node-id="1137:136700" data-name="Caption overlay">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Inter:Regular'] font-normal leading-[normal] min-w-px not-italic relative text-[11px] text-right text-white" dir="auto" data-node-id="1137:136701">
+                لورم ایپسوم متن ساختگی
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[174px] items-start overflow-clip relative rounded-[8px] shrink-0 w-[173px]" data-node-id="1137:136702" data-name="Gallery photo">
+            <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="1137:136703" data-name="Photo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto1} />
+            </div>
+            <div className="absolute bg-[#00000080] bottom-0 content-stretch flex items-start left-0 overflow-clip p-[8px] w-[173px]" data-node-id="1137:136704" data-name="Caption overlay">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Inter:Regular'] font-normal leading-[normal] min-w-px not-italic relative text-[11px] text-right text-white" dir="auto" data-node-id="1137:136705">
+                لورم ایپسوم متن ساختگی
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[174px] items-start overflow-clip relative rounded-[8px] shrink-0 w-[173px]" data-node-id="1137:136706" data-name="Gallery photo">
+            <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="1137:136707" data-name="Photo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto2} />
+            </div>
+            <div className="absolute bg-[#00000080] bottom-0 content-stretch flex items-start left-0 overflow-clip p-[8px] w-[173px]" data-node-id="1137:136708" data-name="Caption overlay">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Inter:Regular'] font-normal leading-[normal] min-w-px not-italic relative text-[11px] text-right text-white" dir="auto" data-node-id="1137:136709">
+                لورم ایپسوم متن ساختگی
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[174px] items-start overflow-clip relative rounded-[8px] shrink-0 w-[173px]" data-node-id="1137:136710" data-name="Gallery photo">
+            <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="1137:136711" data-name="Photo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto3} />
+            </div>
+            <div className="absolute bg-[#00000080] bottom-0 content-stretch flex items-start left-0 overflow-clip p-[8px] w-[173px]" data-node-id="1137:136712" data-name="Caption overlay">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Inter:Regular'] font-normal leading-[normal] min-w-px not-italic relative text-[11px] text-right text-white" dir="auto" data-node-id="1137:136713">
+                لورم ایپسوم متن ساختگی
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[174px] items-start overflow-clip relative rounded-[8px] shrink-0 w-[173px]" data-node-id="1137:136714" data-name="Gallery photo">
+            <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="1137:136715" data-name="Photo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto4} />
+            </div>
+            <div className="absolute bg-[#00000080] bottom-0 content-stretch flex items-start left-0 overflow-clip p-[8px] w-[173px]" data-node-id="1137:136716" data-name="Caption overlay">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Inter:Regular'] font-normal leading-[normal] min-w-px not-italic relative text-[11px] text-right text-white" dir="auto" data-node-id="1137:136717">
+                لورم ایپسوم متن ساختگی
+              </p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[174px] items-start overflow-clip relative rounded-[8px] shrink-0 w-[173px]" data-node-id="1137:136718" data-name="Gallery photo">
+            <div className="flex-[1_0_0] min-h-px relative w-full" data-node-id="1137:136719" data-name="Photo">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto5} />
+            </div>
+            <div className="absolute bg-[#00000080] bottom-0 content-stretch flex items-start left-0 overflow-clip p-[8px] w-[173px]" data-node-id="1137:136720" data-name="Caption overlay">
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Inter:Regular'] font-normal leading-[normal] min-w-px not-italic relative text-[11px] text-right text-white" dir="auto" data-node-id="1137:136721">
+                لورم ایپسوم متن ساختگی
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="content-start flex flex-wrap gap-[8px] items-start justify-end overflow-clip relative shrink-0 w-full" data-node-id="1137:136722" data-name="Section navigation">
+          <div className="backdrop-blur-[5px] border-2 border-[#ffd4c1] border-solid content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[40px] shrink-0 w-[112px]" data-node-id="1137:136723" style={{ backgroundImage: "linear-gradient(199.82551232555934deg, rgb(235, 29, 48) 0%, rgb(90, 9, 17) 97.929%)" }} data-name="Navigation item">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:136723;290:2065">
+              تصاویر
+            </p>
+          </div>
+          <div className="backdrop-blur-[5px] bg-[#222222b3] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0 w-[112px]" data-node-id="1137:136724" data-name="Navigation item">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:136724;290:2058">
+              خرج سیتی کوین
+            </p>
+          </div>
+          <div className="backdrop-blur-[5px] bg-[#222222b3] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0 w-[112px]" data-node-id="1137:136725" data-name="Navigation item">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:136725;290:2058">
+              کسب سیتی کوین
+            </p>
+          </div>
+          <div className="backdrop-blur-[5px] bg-[#222222b3] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0 w-[112px]" data-node-id="1137:136726" data-name="Navigation item">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:136726;290:2058">
+              سایر
+            </p>
+          </div>
+          <div className="backdrop-blur-[5px] bg-[#222222b3] border border-solid border-white content-stretch flex h-[48px] items-center justify-end pb-[17px] pt-[18px] px-[20px] relative rounded-[32px] shrink-0 w-[112px]" data-node-id="1137:136727" data-name="Navigation item">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[normal] not-italic relative shrink-0 text-[12px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:136727;290:2058">
+              خبرها
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="absolute bg-[#000000b3] h-[844px] left-0 top-0 w-[390px]" data-node-id="1137:136728" data-name="Lightbox scrim" />
+      <div className="content-stretch flex flex-col gap-[20px] items-start overflow-clip pb-[72px] pt-[164px] px-[16px] relative shrink-0 w-full" data-node-id="1137:136729" data-name="Open photo lightbox">
+        <div className="content-stretch flex gap-[12px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1137:136730" data-name="Lightbox heading">
+          <div className="bg-[#333333e6] border border-solid border-white content-stretch flex items-center justify-center overflow-clip p-[10px] relative rounded-[30px] shrink-0 size-[44px]" data-node-id="1137:136731" data-name="Close lightbox">
+            <div className="relative shrink-0 size-[24px]" data-node-id="1137:136732" data-name="Close">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgClose} />
+            </div>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[6px] items-end min-w-px overflow-clip relative" data-node-id="1137:136733" data-name="Title area">
+            <p className="[word-break:break-word] font-['DanaFaNum:Medium'] leading-[32px] min-w-full not-italic relative shrink-0 text-[24px] text-right text-white w-[min-content]" dir="auto" data-node-id="1137:136734">
+              لورم ایپسوم متن ساختگی
+            </p>
+            <div className="content-stretch flex gap-[6px] items-center overflow-clip relative shrink-0" data-node-id="1137:136735" data-name="Date">
+              <p className="[word-break:break-word] font-['DanaFaNum:Medium'] leading-[32px] not-italic relative shrink-0 text-[14px] text-right text-white whitespace-nowrap" data-node-id="1137:136736">
+                ۱۴۰۵/۱۲/۱
+              </p>
+              <div className="relative shrink-0 size-[14px]" data-node-id="1137:136737" data-name="Calendar">
+                <div className="absolute inset-[10%_0_0_0]">
+                  <img alt="" className="block max-w-none size-full" src={imgCalendar} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[32px] not-italic relative shrink-0 text-[14px] text-right text-white w-full" dir="auto" data-node-id="1137:136738">
+          لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است.
+        </p>
+        <div className="content-stretch flex flex-col gap-[12px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1137:136739" data-name="Photo column">
+          <div className="h-[162px] relative rounded-[8px] shrink-0 w-full" data-node-id="1137:136740" data-name="Primary photo">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgPhoto} />
+          </div>
+          <div className="content-stretch flex gap-[6px] items-start overflow-clip relative shrink-0 w-full" data-node-id="1137:136741" data-name="Thumbnails">
+            <div className="content-stretch flex flex-[1_0_0] h-[60px] items-start min-w-px overflow-clip relative rounded-[6px]" data-node-id="1137:136742" data-name="Thumbnail">
+              <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="1137:136743" data-name="Customer photo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto1} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] h-[60px] items-start min-w-px overflow-clip relative rounded-[6px]" data-node-id="1137:136744" data-name="Thumbnail">
+              <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="1137:136745" data-name="Card payment photo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto2} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] h-[60px] items-start min-w-px overflow-clip relative rounded-[6px]" data-node-id="1137:136746" data-name="Thumbnail">
+              <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="1137:136747" data-name="Bank cards photo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto3} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] h-[60px] items-start min-w-px overflow-clip relative rounded-[6px]" data-node-id="1137:136748" data-name="Thumbnail">
+              <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="1137:136749" data-name="Mobile banking photo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto4} />
+              </div>
+            </div>
+            <div className="content-stretch flex flex-[1_0_0] h-[60px] items-start min-w-px overflow-clip relative rounded-[6px]" data-node-id="1137:136750" data-name="Thumbnail">
+              <div className="flex-[1_0_0] h-full min-w-px relative" data-node-id="1137:136751" data-name="ATM photo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgPhoto5} />
+              </div>
+              <div className="border-2 border-solid border-white h-[60px] relative rounded-[8px] shrink-0 w-[66px]" data-node-id="1137:136752" data-name="Primary photo">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8px] size-full" src={imgPhoto} />
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex items-start justify-between overflow-clip pt-[4px] relative shrink-0 w-full" data-node-id="1137:136753" data-name="Gallery controls">
+            <div className="bg-[#333333e6] border border-solid border-white content-stretch flex items-center justify-center overflow-clip p-[10px] relative rounded-[30px] shrink-0 size-[44px]" data-node-id="1137:136754" data-name="Previous photo">
+              <div className="relative shrink-0 size-[24px]" data-node-id="1137:136755" data-name="Arrow">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrow} />
+              </div>
+            </div>
+            <div className="bg-[#333333e6] border border-solid border-white content-stretch flex items-center justify-center overflow-clip p-[10px] relative rounded-[30px] shrink-0 size-[44px]" data-node-id="1137:136756" data-name="Next photo">
+              <div className="flex items-center justify-center relative shrink-0" data-node-id="1137:136757">
+                <div className="flex-none rotate-180">
+                  <div className="relative size-[24px]" data-name="Arrow">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgArrow1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+These styles are contained in the design: 11: .
+Component descriptions: The following components have usage descriptions or documentation links defined in Figma. These descriptions provide important context about the intended usage, best practices, and any constraints for each component. Follow these guidelines when implementing or using these components.
+
+## cross
+**Node ID:** 297:2573
+
+cancel, remove
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+IMPORTANT: This design contains prototype interactions. You MUST get the interaction data (triggers, actions, destinations, and transitions) to faithfully recreate this design. IMMEDIATELY call the `get_interaction_context` tool with the same node ID and file key.

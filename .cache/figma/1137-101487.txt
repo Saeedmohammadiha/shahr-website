@@ -1,0 +1,120 @@
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/c37d626d-cf98-478b-92ef-fba8c4fe70b2";
+const img506CdbcdF93E47Ec82Fe34Dedf91C3B82 = `${assetPathPrefix}/f60c263cb1e0267b.png`;
+const img6E2A40756F434C4280677Fc9D1D00Ded1 = `${assetPathPrefix}/e60c525d7cab5908.png`;
+const imgF909040F45Ba4943A524A34D5569705B2 = `${assetPathPrefix}/7674d611128d4668.png`;
+const img28Eea38F9840470E873BC83F321Fa912 = `${assetPathPrefix}/f228ae768adddce2.png`;
+const imgDiscountTicketNoBackground1 = `${assetPathPrefix}/a183d1a41cc07b10.png`;
+const img34Fe3C321Fab4C12Ada42D22441B4F2D2 = `${assetPathPrefix}/38037469b48a0684.png`;
+const img506CdbcdF93E47Ec82Fe34Dedf91C3B81 = `${assetPathPrefix}/25e75023b681cb92.svg`;
+const imgEllipse346 = `${assetPathPrefix}/d889ff15222b360f.svg`;
+const imgF909040F45Ba4943A524A34D5569705B1 = `${assetPathPrefix}/479acbd6f52b187f.svg`;
+const img28Eea38F9840470E873BC83F321Fa0911 = `${assetPathPrefix}/dca8a932f70e5dd3.svg`;
+const imgEllipse347 = `${assetPathPrefix}/4cd80c253b5d0df3.svg`;
+const imgEllipse348 = `${assetPathPrefix}/4fbe58c278b86987.svg`;
+const img34Fe3C321Fab4C12Ada42D22441B4F2D1 = `${assetPathPrefix}/ffa594b00c60a865.svg`;
+
+export default function Component6() {
+  return (
+    <div className="content-stretch flex items-center justify-between relative size-full" data-node-id="1137:101487" data-name="Component 6">
+      <button className="block cursor-pointer h-[58px] relative shrink-0 w-[105px]" data-node-id="1137:101488" data-name="Component 5">
+        <div className="absolute backdrop-blur-[5px] bg-[#ffffff0f] border border-solid border-white content-stretch flex inset-0 items-center justify-end pb-[17px] pl-[52px] pr-[20px] pt-[18px] rounded-[32px]" data-node-id="I1137:101488;106:242" data-name="tab">
+          <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:101488;106:243">
+            سایر
+          </p>
+        </div>
+        <div className="absolute contents left-px top-px" data-node-id="I1137:101488;106:244" data-name="illus">
+          <div className="absolute left-px mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[0px_-13px] mask-size-[99px_56px] size-[62px] top-[14px]" data-node-id="I1137:101488;127:420" style={{ maskImage: `url("${img506CdbcdF93E47Ec82Fe34Dedf91C3B81}")` }} data-name="506cdbcd-f93e-47ec-82fe-34dedf91c3b8 1">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img506CdbcdF93E47Ec82Fe34Dedf91C3B82} />
+          </div>
+          <div className="absolute h-[73px] left-[18px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-17px_-10px] mask-size-[99px_56px] top-[11px] w-[49px]" data-node-id="I1137:101488;106:246" style={{ maskImage: `url("${img506CdbcdF93E47Ec82Fe34Dedf91C3B81}")` }}>
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse346} />
+          </div>
+        </div>
+      </button>
+      <button className="block cursor-pointer h-[58px] relative shrink-0 w-[113px]" data-node-id="1137:101489" data-name="Component 4">
+        <div className="absolute backdrop-blur-[5px] bg-[#ffffff0f] border border-solid border-white content-stretch flex inset-0 items-center justify-end pb-[17px] pl-[52px] pr-[20px] pt-[18px] rounded-[32px]" data-node-id="I1137:101489;106:216" data-name="tab">
+          <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:101489;106:217">
+            خبرها
+          </p>
+        </div>
+        <div className="absolute contents left-px top-px" data-node-id="I1137:101489;106:218" data-name="illus">
+          <div className="absolute left-[-4px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[5px_-7px] mask-size-[99px_56px] size-[73px] top-[8px]" data-node-id="I1137:101489;127:405" style={{ maskImage: `url("${img506CdbcdF93E47Ec82Fe34Dedf91C3B81}")` }} data-name="6e2a4075-6f43-4c42-8067-7fc9d1d00ded 1">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img6E2A40756F434C4280677Fc9D1D00Ded1} />
+          </div>
+          <div className="absolute h-[73px] left-[18px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-17px_-10px] mask-size-[99px_56px] top-[11px] w-[49px]" data-node-id="I1137:101489;106:220" style={{ maskImage: `url("${img506CdbcdF93E47Ec82Fe34Dedf91C3B81}")` }}>
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse346} />
+          </div>
+        </div>
+      </button>
+      <button className="block cursor-pointer h-[58px] relative shrink-0 w-[121px]" data-node-id="1137:101490" data-name="Component 3">
+        <div className="absolute backdrop-blur-[5px] bg-[#ffffff0f] border border-solid border-white content-stretch flex inset-0 items-center justify-end pb-[17px] pl-[52px] pr-[20px] pt-[18px] rounded-[32px]" data-node-id="I1137:101490;101:180" data-name="tab">
+          <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:101490;101:181">
+            تصاویر
+          </p>
+        </div>
+        <div className="absolute contents left-px top-px" data-node-id="I1137:101490;101:182" data-name="illus">
+          <div className="absolute left-[5px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-4px_-17px] mask-size-[99px_56px] size-[56px] top-[18px]" data-node-id="I1137:101490;127:368" style={{ maskImage: `url("${imgF909040F45Ba4943A524A34D5569705B1}")` }} data-name="f909040f-45ba-4943-a524-a34d5569705b 1">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgF909040F45Ba4943A524A34D5569705B2} />
+          </div>
+          <div className="absolute h-[73px] left-[18px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-17px_-10px] mask-size-[99px_56px] top-[11px] w-[49px]" data-node-id="I1137:101490;101:185" style={{ maskImage: `url("${imgF909040F45Ba4943A524A34D5569705B1}")` }}>
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse346} />
+          </div>
+        </div>
+      </button>
+      <div className="h-[58px] relative shrink-0 w-[175px]" data-node-id="1137:101491" data-name="Component 6">
+        <div className="absolute backdrop-blur-[5px] bg-[#ffffff0f] border border-solid border-white content-stretch flex inset-0 items-center justify-end pb-[17px] pl-[52px] pr-[20px] pt-[18px] rounded-[32px]" data-node-id="1137:101492" data-name="tab">
+          <p className="[word-break:break-word] font-['DanaFaNum:Light'] leading-[normal] not-italic relative shrink-0 text-[16px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="1137:101493">
+            خرج سیتی کوین
+          </p>
+        </div>
+        <div className="absolute contents left-px top-px" data-node-id="1137:101494" data-name="illus">
+          <div className="absolute left-[-10px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[11px_-9px] mask-size-[113px_56px] size-[71px] top-[10px]" data-node-id="1137:101496" style={{ maskImage: `url("${img28Eea38F9840470E873BC83F321Fa0911}")` }} data-name="28eea38f-9840-470e-873b-c83f321fa091 1">
+            <div aria-hidden className="absolute inset-0 pointer-events-none">
+              <img alt="" className="absolute max-w-none object-cover size-full" src={img28Eea38F9840470E873BC83F321Fa912} />
+              <img alt="" className="absolute max-w-none object-cover size-full" src={img28Eea38F9840470E873BC83F321Fa912} />
+            </div>
+          </div>
+          <div className="absolute flex items-center justify-center left-[27.57px] size-[77.863px] top-[15.57px]" data-node-id="1137:101497">
+            <div className="-rotate-30 flex-none">
+              <div className="mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-26.568px_-14.568px] mask-size-[113px_56px] relative size-[57px]" style={{ maskImage: `url("${img28Eea38F9840470E873BC83F321Fa0911}")` }} data-name="discount_ticket_no_background 1">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDiscountTicketNoBackground1} />
+              </div>
+            </div>
+          </div>
+          <div className="absolute h-[73px] left-[18px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-17px_-10px] mask-size-[113px_56px] top-[11px] w-[49px]" data-node-id="1137:101498" style={{ maskImage: `url("${img28Eea38F9840470E873BC83F321Fa0911}")` }}>
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse346} />
+          </div>
+        </div>
+      </div>
+      <button className="block cursor-pointer h-[66px] relative shrink-0 w-[204px]" data-node-id="1137:101499" data-name="11">
+        <div className="absolute backdrop-blur-[5px] border-2 border-[#ff7683] border-solid content-stretch flex inset-0 items-center justify-end pb-[17px] pl-[65px] pr-[20px] pt-[18px] rounded-[40px]" data-node-id="I1137:101499;101:123" style={{ backgroundImage: "linear-gradient(195.22492604999843deg, rgb(235, 29, 48) 0%, rgb(90, 9, 17) 97.929%)" }} data-name="tab">
+          <p className="[word-break:break-word] font-['DanaFaNum:Regular'] leading-[normal] not-italic relative shrink-0 text-[18px] text-center text-white whitespace-nowrap" dir="auto" data-node-id="I1137:101499;101:124">
+            کسب سیتی کوین
+          </p>
+        </div>
+        <div className="absolute contents left-[2px] top-[2px]" data-node-id="I1137:101499;101:125" data-name="illus">
+          <div className="absolute h-[73px] left-[17px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-15px_-10px] mask-size-[105px_62px] top-[12px] w-[53px]" data-node-id="I1137:101499;101:135" style={{ maskImage: `url("${imgEllipse347}")` }}>
+            <div className="absolute inset-[-68.49%_-94.34%]">
+              <img alt="" className="block max-w-none size-full" src={imgEllipse348} />
+            </div>
+          </div>
+          <div className="absolute contents left-[11px] top-[9.85px]" data-node-id="I1137:101499;101:127" data-name="pic">
+            <div className="absolute h-[193.967px] left-[-89.02px] mask-position-[91.02px_6.793px,_100.02px_14.646px] mask-size-[105px_62px,_58.583px_71.086px] top-[-4.79px] w-[258.622px]" data-node-id="I1137:101499;101:129" style={{ maskImage: `url("${imgEllipse347}"), url("${img34Fe3C321Fab4C12Ada42D22441B4F2D1}")` }} data-name="34fe3c32-1fab-4c12-ada4-2d22441b4f2d 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={img34Fe3C321Fab4C12Ada42D22441B4F2D2} />
+            </div>
+          </div>
+        </div>
+      </button>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+The generated code contains image and SVG URL constants, e.g. const image = `${assetPathPrefix}/<asset file name>`, where assetPathPrefix is declared once at the top of the code and every asset URL interpolates it. These URLs are temporary download sources and expire after 7 days. Download each asset into the project with curl -L, then replace its URL in the generated code with a reference to the downloaded asset. Never use the temporary URLs as runtime image sources.
+IMPORTANT: This design contains prototype interactions. You MUST get the interaction data (triggers, actions, destinations, and transitions) to faithfully recreate this design. IMMEDIATELY call the `get_interaction_context` tool with the same node ID and file key.
