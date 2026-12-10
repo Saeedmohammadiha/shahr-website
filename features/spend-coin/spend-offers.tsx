@@ -58,6 +58,7 @@ export async function SpendOffers() {
           defaultValue={"raffles"}
           keepMounted
           label={"نوع جشنواره"}
+          listClassName={"max-w-164 grid-cols-3 rounded-full max-md:[&>button]:min-h-9 max-md:[&>button]:px-1 max-md:[&>button:not([data-active])]:text-[#bababa] max-md:[&>button[data-active]]:font-bold"}
           sections={
             festivalTabs.map(({
               label, value,

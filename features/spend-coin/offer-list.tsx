@@ -15,12 +15,12 @@ export function OfferList({
   return (
     <div
       aria-label={label}
-      className={"snap-x snap-proximity overflow-x-auto overscroll-x-contain rounded-[1.625rem] pb-3 focus-visible:-outline-offset-2"}
+      className={"-me-5 snap-x snap-proximity overflow-x-auto overscroll-x-contain pb-3 focus-visible:-outline-offset-2 md:-me-[max(1.25rem,calc((100vw-72.375rem)/2))]"}
       data-horizontal-scroll={""}
       role={"region"}
       tabIndex={0}
     >
-      <ul className={"flex gap-4 p-px md:gap-[1.875rem]"}>
+      <ul className={"flex gap-5 md:gap-[1.875rem]"}>
         {
           offers.map((offer) => {
             return <OfferCard key={offer.id} kind={kind} offer={offer} />;

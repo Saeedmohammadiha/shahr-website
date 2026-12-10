@@ -6,9 +6,9 @@ import {
 } from "./types";
 
 const statusStyles = {
-  active: "bg-[#203c30] text-[#9bf1b7]",
-  ended: "bg-[#49302e] text-[#ffada9]",
-  upcoming: "bg-[#493b27] text-[#ffdc8d]",
+  active: "bg-[#78db601a] text-[#78db60]",
+  ended: "bg-[#aaaaaa1a] text-[#b1b1b1]",
+  upcoming: "bg-[#b877ff33] text-[#d3b1fa]",
 };
 
 export function OfferStatus({
@@ -21,7 +21,7 @@ export function OfferStatus({
   }
 
   return (
-    <span className={`w-fit shrink-0 rounded-full px-2 text-xs leading-7 ${statusStyles[status]}`}>
+    <span className={`w-fit shrink-0 rounded-full px-3 text-xs/7 font-medium ${statusStyles[status]}`}>
       {festivalStatuses[status]}
     </span>
   );

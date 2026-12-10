@@ -7,7 +7,7 @@ export async function SocialLinksList() {
   const links = await getSocialLinks();
 
   return (
-    <ul className={"grid justify-items-start gap-2"}>
+    <ul className={"grid justify-items-start gap-3"}>
       {
         links.map(({
           href, icon, label,
@@ -15,7 +15,7 @@ export async function SocialLinksList() {
           return (
             <li key={href}>
               <a
-                className={"border-gradient flex shrink-0 items-center gap-2 rounded-full border border-white/25 bg-[#483532] px-4 py-2 text-sm whitespace-nowrap text-white"}
+                className={"border-gradient flex shrink-0 items-center gap-2 rounded-full border min-h-12 border-white/25 bg-[#505050]/60 px-4 text-sm/normal whitespace-nowrap text-white backdrop-blur-[5px]"}
                 href={href}
                 rel={"noopener noreferrer"}
                 target={"_blank"}

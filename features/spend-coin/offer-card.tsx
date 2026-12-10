@@ -27,11 +27,11 @@ export function OfferCard({
   offer: SpendOffer;
 }) {
   return (
-    <li className={"group/offer border-gradient flex w-[min(16.625rem,85%)] shrink-0 snap-start flex-col rounded-[1.625rem] bg-white/8 p-1.5"}>
+    <li className={"group/offer relative flex min-h-82.5 w-[min(16.625rem,85%)] shrink-0 snap-start flex-col rounded-[2rem] bg-card p-1.5 md:hover:bg-[#434343]"}>
       <OfferImage offer={offer} />
-      <div className={"flex flex-1 flex-col gap-2 p-1.5 pt-3 text-sm leading-6"}>
+      <div className={"flex flex-1 flex-col gap-3 px-1.5 pt-3 pb-1 text-sm/8"}>
         <div className={"flex items-start justify-between gap-2"}>
-          <Typography as={"h3"} className={"text-base font-bold"}>
+          <Typography as={"h3"} className={"text-base/8 font-medium"}>
             {
               kind === "festival" && site.appUrl
                 ? <a className={"cursor-pointer after:absolute after:inset-0"} href={site.appUrl}>{offer.title}</a>

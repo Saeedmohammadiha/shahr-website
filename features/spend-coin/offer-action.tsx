@@ -27,7 +27,7 @@ const offerActions = {
   festival: "مشاهده جزئیات",
 };
 
-const offerHover = "group-hover/offer:bg-[#a0313b]/40";
+const offerHover = "group-hover/offer:bg-[#ffaaaa26]";
 
 export function OfferAction({
   kind, offer,

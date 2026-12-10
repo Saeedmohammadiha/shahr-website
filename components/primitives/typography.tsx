@@ -3,10 +3,11 @@ import {
 } from "react";
 
 const typographyStyles = {
-  display: "text-[1.65rem] font-bold leading-[1.35] md:text-[clamp(1.75rem,3.34vw,3rem)]",
-  heading: "text-2xl font-bold leading-[1.45]",
-  lead: "text-sm leading-6 text-white/90 md:text-lg md:leading-8",
-  subheading: "text-lg font-bold md:text-2xl",
+  display: "text-2xl/9 font-bold md:text-5xl/[1.4375]",
+  heading: "text-2xl/[2.125rem] font-bold",
+  lead: "text-sm/6 text-white md:text-lg/8",
+  sectionTitle: "text-2xl/[2.125rem] font-bold md:text-[2rem]/[1.4375]",
+  subheading: "text-lg/[1.625rem] font-bold md:text-2xl/[2.125rem]",
 };
 
 interface TypographyProps extends ComponentPropsWithoutRef<"p"> {

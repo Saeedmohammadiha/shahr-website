@@ -33,14 +33,14 @@ export function ActivityCards({
               limits={
                 (
                   <>
-                    <span className={"inline-flex items-center gap-1.5"}>
-                      {"سقف ماهانه"}
-                      <CoinBadge amount={persianNumber.format(monthlyLimit)} iconSrc={iconSrc} />
-                    </span>
-                    <span className={"inline-flex items-center gap-1.5"}>
-                      {"سقف سالانه"}
-                      <CoinBadge amount={persianNumber.format(annualLimit)} />
-                    </span>
+                    <div className={"flex flex-col-reverse"}>
+                      <dt>{"سقف ماهانه"}</dt>
+                      <dd><CoinBadge activity amount={persianNumber.format(monthlyLimit)} iconSrc={iconSrc} /></dd>
+                    </div>
+                    <div className={"flex flex-col-reverse"}>
+                      <dt>{"سقف سالانه"}</dt>
+                      <dd><CoinBadge activity amount={persianNumber.format(annualLimit)} /></dd>
+                    </div>
                   </>
                 )
               }

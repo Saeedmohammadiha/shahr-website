@@ -429,7 +429,7 @@ export function LandingExperience({
 
   return (
     <div
-      className={"group/landing landing-backdrop relative isolate min-h-dvh pb-(--navigation-height) [--header-height:calc(5.75rem+env(safe-area-inset-top))] [--navigation-height:calc(4.5rem+env(safe-area-inset-bottom))] [--panel-height:calc(100dvh-var(--header-height)-var(--navigation-height))] md:[--header-height:5.875rem] md:[--navigation-height:7rem] data-enhanced:grid data-enhanced:h-dvh data-enhanced:grid-cols-1 data-enhanced:grid-rows-[var(--header-height)_minmax(0,1fr)_var(--navigation-height)] data-enhanced:overflow-hidden data-enhanced:pb-0"}
+      className={"group/landing landing-backdrop relative isolate min-h-dvh pb-(--navigation-height) [--header-height:calc(5.75rem+env(safe-area-inset-top))] [--navigation-height:calc(6.5rem+env(safe-area-inset-bottom))] [--panel-height:calc(100dvh-var(--header-height)-var(--navigation-height))] md:[--header-height:5.875rem] md:[--navigation-height:7rem] data-enhanced:grid data-enhanced:h-dvh data-enhanced:grid-cols-1 data-enhanced:grid-rows-[var(--header-height)_minmax(0,1fr)_var(--navigation-height)] data-enhanced:overflow-hidden data-enhanced:pb-0"}
       ref={rootRef}
     >
       {header}
@@ -444,7 +444,7 @@ export function LandingExperience({
             return (
               <section
                 aria-label={label}
-                className={"landing-panel focus-visible:-outline-offset-3 group-data-transitioning/landing:pointer-events-none group-data-enhanced/landing:col-start-1 group-data-enhanced/landing:row-start-1 group-data-enhanced/landing:min-h-0 group-data-enhanced/landing:min-w-0 group-data-enhanced/landing:touch-pan-y group-data-enhanced/landing:touch-pinch-zoom group-data-enhanced/landing:overflow-x-hidden group-data-enhanced/landing:overflow-y-auto group-data-enhanced/landing:overscroll-none group-data-enhanced/landing:scrollbar-none group-data-enhanced/landing:[&[inert]:not([data-sliding])]:invisible"}
+                className={"landing-panel focus-visible:-outline-offset-3 group-data-transitioning/landing:pointer-events-none group-data-enhanced/landing:col-start-1 group-data-enhanced/landing:row-start-1 group-data-enhanced/landing:min-h-0 group-data-enhanced/landing:min-w-0 group-data-enhanced/landing:overflow-x-hidden group-data-enhanced/landing:overflow-y-auto group-data-enhanced/landing:overscroll-none group-data-enhanced/landing:scrollbar-none group-data-enhanced/landing:[&[inert]:not([data-sliding])]:invisible"}
                 id={id}
                 key={id}
                 tabIndex={0}

@@ -28,7 +28,7 @@ export function WalletRow({
   );
 
   return (
-    <li className={"border-gradient flex flex-col items-center gap-x-3 gap-y-1 rounded-3xl bg-white/[0.085] p-2 min-[601px]:flex-row min-[601px]:justify-between sm:rounded-full md:p-1"}>
+    <li className={"border-gradient flex flex-col items-center gap-x-3 gap-y-1 rounded-3xl bg-[#d9d9d91a] p-2 min-[601px]:flex-row min-[601px]:justify-between sm:rounded-full md:p-1"}>
       <div className={"flex items-center gap-2 text-center text-sm leading-8 min-[601px]:text-start md:text-lg"}>
         <Image
           alt={""}

@@ -11,7 +11,7 @@ export function OfferImage({
   return (
     <Image
       alt={""}
-      className={"aspect-[254/144] w-full rounded-[1.25rem] object-cover"}
+      className={"aspect-[254/144] w-full rounded-[1.75rem] object-cover"}
       height={144}
       src={offer.image}
       width={254}

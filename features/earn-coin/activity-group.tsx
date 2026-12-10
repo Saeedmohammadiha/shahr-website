@@ -6,6 +6,9 @@ import {
   CoinBadge,
 } from "../../components/coin-badge";
 import {
+  Collapsible,
+} from "../../components/primitives/collapsible";
+import {
   Typography,
 } from "../../components/primitives/typography";
 import {
@@ -34,36 +37,38 @@ export function ActivityGroup({
     };
   });
   const titleId = `${group.id}-title`;
+  const previewCount = 3;
+  const canExpand = group.collapsible && activities.length > previewCount;
 
   return (
     <section aria-labelledby={titleId} className={"landing-part"}>
       {intro}
-      <Typography as={"h3"} className={"mb-5 text-accent md:mb-3"} id={titleId} variant={"subheading"}>
+      <Typography as={"h3"} className={"mb-5 text-accent"} id={titleId} variant={"subheading"}>
         {group.title}
       </Typography>
-      <div className={"md:hidden"}>
-        <ActivityCards activities={group.collapsible ? activities.slice(0, 3) : activities} />
+      <div className={"grid gap-4 md:hidden"}>
+        <ActivityCards activities={canExpand ? activities.slice(0, previewCount) : activities} />
         {
-          group.collapsible && (
-            <details className={"group/activities mt-4"}>
-              <summary className={"flex min-h-11 cursor-pointer list-none items-center justify-center gap-2 rounded-xl bg-[#382323] font-bold text-accent group-open/activities:mb-4 [&::-webkit-details-marker]:hidden"}>
-                <span className={"group-open/activities:hidden"}>{"بیشتر"}</span>
-                <span className={"hidden group-open/activities:inline"}>{"کمتر"}</span>
-                <Image alt={""} className={"group-open/activities:rotate-180"} height={20} src={"/shahr/more-arrow.svg"} width={20} />
-              </summary>
-              <ActivityCards activities={activities.slice(3)} />
-            </details>
+          canExpand && (
+            <Collapsible
+              className={"flex min-h-[42px] w-full cursor-pointer items-center justify-center gap-2.5 rounded-xl bg-accent/10 py-2 text-lg/[26px] font-bold text-accent data-panel-open:mt-4"}
+              collapsedLabel={"بیشتر"}
+              expandedLabel={"کمتر"}
+              indicator={<Image alt={""} className={"-rotate-90 group-data-panel-open/collapsible:rotate-90"} height={16} src={"/shahr/more-arrow.svg"} width={16} />}
+            >
+              <ActivityCards activities={activities.slice(previewCount)} />
+            </Collapsible>
           )
         }
       </div>
-      <table aria-labelledby={titleId} className={"hidden w-full border-separate border-spacing-y-[0.45rem] text-start text-xs leading-normal md:table"}>
-        <thead className={"[&_th]:ps-[1.125rem] [&_th]:pe-2 [&_th]:pb-2 [&_th]:text-start [&_th]:font-normal [&_th]:text-white/82 [&_th:last-child]:px-0 [&_th:last-child]:text-center"}>
+      <table aria-labelledby={titleId} className={"-mx-3 hidden w-[calc(100%+1.5rem)] table-fixed border-separate border-spacing-x-3 border-spacing-y-2 text-start text-xs/7 md:table"}>
+        <thead className={"[&_th]:pb-2 [&_th]:text-start [&_th]:font-normal [&_th]:text-white/82"}>
           <tr>
-            <th scope={"col"}><span className={"sr-only"}>{"شماره"}</span></th>
-            <th scope={"col"}>{"عنوان فعالیت"}</th>
-            <th scope={"col"}>{"نحوه محاسبه سیتی کوین"}</th>
-            <th className={"px-0 text-center!"} scope={"col"}>{"سقف ماهانه"}</th>
-            <th scope={"col"}>{"سقف سالانه"}</th>
+            <th className={"w-11"} scope={"col"}><span className={"sr-only"}>{"شماره"}</span></th>
+            <th className={"px-5"} scope={"col"}>{"عنوان فعالیت"}</th>
+            <th className={"w-[235px] text-center!"} scope={"col"}>{"نحوه محاسبه سیتی کوین"}</th>
+            <th className={"w-24 px-1 whitespace-nowrap"} scope={"col"}>{"سقف ماهانه"}</th>
+            <th className={"w-24 px-1 whitespace-nowrap"} scope={"col"}>{"سقف سالانه"}</th>
           </tr>
         </thead>
         <tbody>
@@ -72,12 +77,12 @@ export function ActivityGroup({
               annualLimit, calculation, monthlyLimit, number, title,
             }) => {
               return (
-                <tr className={"h-21 lg:h-17 xl:h-12"} key={number}>
-                  <th className={"w-14 text-center"} scope={"row"}>{persianNumber.format(number)}</th>
+                <tr className={"h-8.5"} key={number}>
+                  <th className={"text-center text-xl/6 font-bold"} scope={"row"}>{persianNumber.format(number)}</th>
                   <ActivityCell>{title}</ActivityCell>
-                  <ActivityCell className={"w-[21%] text-center"}>{calculation}</ActivityCell>
-                  <ActivityCell limit><CoinBadge amount={persianNumber.format(monthlyLimit)} plain /></ActivityCell>
-                  <ActivityCell limit><CoinBadge amount={persianNumber.format(annualLimit)} plain /></ActivityCell>
+                  <ActivityCell className={"text-center"}>{calculation}</ActivityCell>
+                  <td className={"align-middle leading-none"}><CoinBadge activity amount={persianNumber.format(monthlyLimit)} /></td>
+                  <td className={"align-middle leading-none"}><CoinBadge activity amount={persianNumber.format(annualLimit)} /></td>
                 </tr>
               );
             })
