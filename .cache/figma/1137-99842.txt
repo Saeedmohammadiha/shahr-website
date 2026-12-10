@@ -1,4 +1,4 @@
-const assetPathPrefix = "https://www.figma.com/api/mcp/asset/df744f96-c99b-45f8-a1e7-5ea5769a3833";
+const assetPathPrefix = "https://www.figma.com/api/mcp/asset/9614f685-9c8d-4f54-ba2c-fbe63b4b698c";
 const imgGroup48096478 = `${assetPathPrefix}/cd4474bfba86bae0.svg`;
 
 export default function Frame48096513() {
